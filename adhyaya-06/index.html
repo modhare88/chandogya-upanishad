@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chapter 6 — Sad-vidyā: &#x27;That Thou Art&#x27; — Chāndogya Upaniṣad</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+.pair-mr{display:block;margin-top:.45rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+.bhashya{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 1rem}
+.bhashya .bhashya-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;
+  color:var(--muted);margin-bottom:.5rem}
+.bhashya .deva{font-size:1.08rem;line-height:2}
+.chandas{font-size:.9rem;color:var(--muted)}
+table.facts,table.tbl{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.98rem}
+table.facts th,table.facts td,table.tbl th,table.tbl td{border:1px solid var(--border);
+  padding:.55rem .8rem;text-align:left;vertical-align:top;background:var(--card)}
+table.facts th{width:11rem;color:var(--accent);background:var(--accent-soft);font-weight:bold}
+table.tbl th{color:var(--accent);background:var(--accent-soft)}
+.about-card{display:block;background:#f7f1e3;border:1px solid var(--gold);border-radius:12px;
+  padding:1.2rem 1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink)}
+.about-card:hover{border-color:var(--accent)}
+.about-card h3{margin:0 0 .3rem;color:var(--accent);font-size:1.25rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/.glance{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:.9rem 1.1rem;margin:1rem 0}
+.glance h3{margin:.1rem 0 .4rem;font-size:1.05rem;color:var(--accent)}.glance ul{margin:.2rem 0 0;padding-left:1.2rem}.glance li{margin:.25rem 0}.glance a{color:var(--accent)}
+body[data-lang="both"] .crumb .bl-mr,body[data-lang="both"] .here .bl-mr,body[data-lang="both"] th .bl-mr,body[data-lang="both"] h2 .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .crumb .bl-mr::before,body[data-lang="both"] .here .bl-mr::before,body[data-lang="both"] th .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] h2 .bl-mr::before{content:" / ";opacity:.6}/*IDX-CSS*/
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../index.html"><span>&#x0950;</span> Chāndogya Upaniṣad Study</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ ॐ आप्यायन्तु ममाङ्गानि ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Chāndogya</span><span class="bl-mr lang-mr">छान्दोग्य</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Chapter 6 — Sad-vidyā: &#x27;That Thou Art&#x27;</span><span class="bl-mr lang-mr">अध्याय 6 — सद्विद्या: 'तत्त्वमसि'</span></span>
+</div>
+<h1><span class="bl-en lang-en">Chapter 6 — Sad-vidyā: &#x27;That Thou Art&#x27;</span><span class="bl-mr lang-mr">अध्याय 6 — सद्विद्या: 'तत्त्वमसि'</span></h1>
+<div class="deva" style="font-size:1.4rem;color:var(--muted)">षष्ठोऽध्यायः</div>
+<p class="meta">Uddālaka Āruṇi teaches his son Śvetaketu that Being alone was in the beginning, that every name and form rests on it, and that its subtle essence is the Self of all — tat tvam asi · Units 6.1.1–6.16.3 &middot; 16 khaṇḍas &middot; 69 mantras</p>
+<div class="lang-en"><div class="trans-label">English</div><p>Śvetaketu returns home after twelve years of study, conceited with his learning. His father Uddālaka asks whether he sought the ādeśa, the teaching by which the unheard becomes heard — as by one lump of clay everything of clay is known, a modification being a mere name and the clay alone true. The boy confesses his teachers never knew it, and Uddālaka begins: &#x27;Being alone, my dear, was this in the beginning, one only, without a second&#x27; — not non-being, for how could Being be born of non-being? Being resolved to be many, and emitted fire, water and food in turn. Entering the living being, it made each deity threefold: the red in fire is fire&#x27;s form, the white water&#x27;s, the black food&#x27;s. Food, water and fire, eaten, divide three ways, and their finest parts become mind, breath and speech — the mind consists of food. The fifteen-day fast proves it: starved to one coal-like part, Śvetaketu forgets the Vedas; fed, he remembers. Then the teaching closes nine times on one refrain: in sleep a man is united with Being, as juices in honey and rivers in the ocean; the great banyan rises from a seed in which nothing can be seen; salt dissolved in water is tasted everywhere; the blindfolded man reaches home once a teacher points the road — &#x27;the man who has a teacher knows&#x27;. Each time: that subtle essence is the Self of this whole world — tat tvam asi, that thou art, Śvetaketu.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>बारा वर्षांच्या अध्ययनानंतर श्वेतकेतू आपल्या विद्येच्या अभिमानाने घरी परततो. त्याचे वडील उद्दालक विचारतात की ज्यामुळे न ऐकलेले ऐकू येते त्या आदेशाचा — त्या शिकवणीचा — त्याने शोध घेतला का — जसे मातीच्या एका गोळ्यावरून मातीचे सर्व काही कळते, विकार म्हणजे केवळ नाव असून मातीच सत्य. आपले गुरू हे कधीच जाणत नव्हते हे मुलगा कबूल करतो, आणि उद्दालक सुरू करतात: &#x27;प्रिय, आरंभी हे केवळ सतच होते, एकमेव, द्वितीयरहित&#x27; — असत नव्हे, कारण असतातून सत कसे जन्माला येईल? सताने अनेक होण्याचा संकल्प केला आणि क्रमाने तेज, जल व अन्न निर्माण केले. जिवंत प्राण्यात प्रवेश करून त्याने प्रत्येक देवतेला त्रिवृत् केले: अग्नीतील लाल हे तेजाचे रूप, पांढरे जलाचे, काळे अन्नाचे. खाल्लेले अन्न, जल व तेज तीन प्रकारे विभागतात, आणि त्यांचे सर्वात सूक्ष्म भाग मन, प्राण व वाणी बनतात — मन अन्नाने बनलेले आहे. पंधरा दिवसांचा उपवास हे सिद्ध करतो: एका निखाऱ्यासारख्या भागापर्यंत क्षीण झालेला श्वेतकेतू वेद विसरतो; खाल्ल्यावर त्याला आठवते. मग शिकवण नऊ वेळा एकाच पुनरुच्चारावर बंद होते: झोपेत मनुष्य सताशी एकरूप होतो, जसे रस मधात व नद्या समुद्रात विलीन होतात; ज्यात काहीच दिसत नाही अशा बीजातून मोठा वड उगवतो; पाण्यात विरघळलेल्या मिठाची सर्वत्र चव येते; डोळे बांधलेला माणूस गुरू मार्ग दाखवतात तेव्हा घरी पोहोचतो — &#x27;ज्याला गुरू आहे तो माणूस जाणतो&#x27;. प्रत्येक वेळी: तो सूक्ष्म सार या संपूर्ण जगाचा आत्मा आहे — तत् त्वम् असि, तू तेच आहेस, श्वेतकेतु.</p></div>
+<ul class="themes lang-en"><li>&#x27;Did you ask for that teaching (ādeśa) by which the unheard becomes heard?&#x27; (6.1.3)</li><li>&#x27;Being alone, my dear, was this in the beginning, one only, without a second&#x27; — sad eva somya idam agra āsīt (6.2.1)</li><li>Modification is a name, a handle of speech — vācārambhaṇaṃ vikāro nāmadheyam (6.1.4)</li><li>The threefold development (trivṛtkaraṇa): all things are fire, water and food (6.4.1–6.4.7)</li><li>&#x27;The mind consists of food, breath of water, speech of fire&#x27; — proved by the fifteen-day fast (6.5.4, 6.7.1–6)</li><li>Nine examples, one refrain: honey, rivers, the tree, the seed, the salt — tat tvam asi (6.8.6–6.16.3)</li><li>&#x27;The man who has a teacher knows&#x27; — ācāryavān puruṣo veda; delay only until release from the body (6.14.3)</li></ul><ul class="themes lang-mr"><li>&#x27;ज्या (आदेश) शिकवणीमुळे न ऐकलेले ऐकू येते त्या शिकवणीविषयी तू विचारलेस का?&#x27; (6.1.3)</li><li>&#x27;प्रिय, आरंभी हे केवळ सतच होते, एकमेव, द्वितीयरहित&#x27; — सद् एव सोम्य इदम् अग्र आसीत् (6.2.1)</li><li>विकार म्हणजे नाव, वाणीचा हाताळ — वाचारम्भणं विकारो नामधेयम् (6.1.4)</li><li>त्रिवृत्करण: सर्व गोष्टी तेज, जल व अन्न आहेत (6.4.1–6.4.7)</li><li>&#x27;मन अन्नाने बनलेले आहे, प्राण जलाने, वाणी तेजाने&#x27; — पंधरा दिवसांच्या उपवासाने सिद्ध (6.5.4, 6.7.1–6)</li><li>नऊ उदाहरणे, एक पुनरुच्चार: मध, नद्या, झाड, बी, मीठ — तत् त्वम् असि (6.8.6–6.16.3)</li><li>&#x27;ज्याला गुरू आहे तो माणूस जाणतो&#x27; — आचार्यवान् पुरुषो वेद; फक्त देहातून सुटेपर्यंतच विलंब (6.14.3)</li></ul>
+<form class="goto" data-pat="verse-{k}.html" data-max="516"><span><span class="bl-en lang-en">Go to</span><span class="bl-mr lang-mr">येथे जा</span>:</span><label><span class="bl-en lang-en">mantra</span><span class="bl-mr lang-mr">मंत्र</span> <input name="k" type="number" min="1" max="516" required></label><button type="submit"><span class="bl-en lang-en">Go</span><span class="bl-mr lang-mr">जा</span></button></form>
+<h2><span class="bl-en lang-en">Mantras</span><span class="bl-mr lang-mr">मंत्र</span></h2>
+<h3 class="catch"><span class="bl-en lang-en">Khaṇḍa 1 — The Non-Duality of the Self</span><span class="bl-mr lang-mr">खण्ड 1 — आत्म्याचे अद्वैत</span></h3>
+<a class="verse-link" href="verse-448.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 6.1.1</span><span class="bl-mr lang-mr">मंत्र 6.1.1</span></span>
+  <span><span class="deva verse-first">श्वेतकेतुर्हारुणेय आस तं ह पितोवाच श्वेतकेतो वस ब्रह्मचर्यं न वै सोम्यास्मत्कुलीनोऽननूच्य ब्रह्मबन्धुरिव भवतीति</span></span>
+</a>
+<a class="verse-link" href="verse-449.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 6.1.2</span><span class="bl-mr lang-mr">मंत्र 6.1.2</span></span>
+  <span><span class="deva verse-first">स ह द्वादशवर्ष उपेत्य चतुर्विंशतिवर्षः सर्वान्वेदानधीत्य महामना अनूचानमानी स्तब्ध एयाय तंह पितोवाच</span></span>
+</a>
+<a class="verse-link" href="verse-450.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 6.1.3</span><span class="bl-mr lang-mr">मंत्र 6.1.3</span></span>
+  <span><span class="deva verse-first">श्वेतकेतो यन्नु सोम्येदं महामना अनूचानमानी स्तब्धोऽस्युत तमादेशमप्राक्ष्यः येनाश्रुतं श्रुतं भवत्यमतं मतमविज्ञातं विज्ञातमिति कथं नु भगवः स आदेशो भवतीति</span></span>
+</a>
+<a class="verse-link" href="verse-451.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 6.1.4</span><span class="bl-mr lang-mr">मंत्र 6.1.4</span></span>
+  <span><span class="deva verse-first">यथा सोम्यैकेन मृत्पिण्डेन सर्वं मृन्मयं विज्ञातं स्याद्वाचारम्भणं विकारो नामधेयं मृत्तिकेत्येव सत्यम्</span></span>
+</a>
+<a class="verse-link" href="verse-452.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 6.1.5</span><span class="bl-mr lang-mr">मंत्र 6.1.5</span></span>
+  <span><span class="deva verse-first">यथा सोम्यैकेन लोहमणिना सर्वं लोहमयं विज्ञातं स्याद्वाचारम्भणं विकारो नामधेयं लोहमित्येव सत्यम्</span></span>
+</a>
+<a class="verse-link" href="verse-453.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 6.1.6</span><span class="bl-mr lang-mr">मंत्र 6.1.6</span></span>
+  <span><span class="deva verse-first">यथा सोम्यिकेन नखनिकृन्तनेन सर्वं कार्ष्णायसं विज्ञातं स्याद्वाचारम्भणं विकारो नामधेयं कृष्णायसमित्येव सत्यमेवंसोम्य स आदेशो भवतीति</span></span>
+</a>
+<a class="verse-link" href="verse-454.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 6.1.7</span><span class="bl-mr lang-mr">मंत्र 6.1.7</span></span>
+  <span><span class="deva verse-first">न वै नूनं भगवन्तस्त एतदवेदिषुर्यद्ध्येतदवेदिष्यन्कथं मे नावक्ष्यन्निति भगवांस्त्वेव मे तद्ब्रवीत्विति तथा सोम्येति होवाच</span></span>
+</a><h3 class="catch"><span class="bl-en lang-en">Khaṇḍa 2</span><span class="bl-mr lang-mr">खण्ड 2</span></h3>
+<a class="verse-link" href="verse-455.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 6.2.1</span><span class="bl-mr lang-mr">मंत्र 6.2.1</span></span>
+  <span><span class="deva verse-first">सदेव सोम्येदमग्र आसीदेकमेवाद्वितीयम् । तद्धैक आहुरसदेवेदमग्र आसीदेकमेवाद्वितीयं तस्मादसतः सज्जायत</span></span>
+</a>
+<a class="verse-link" href="verse-456.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 6.2.2</span><span class="bl-mr lang-mr">मंत्र 6.2.2</span></span>
+  <span><span class="deva verse-first">कुतस्तु खलु सोम्यैवंस्यादिति होवाच कथमसतः सज्जायेतेति। सत्त्वेव सोम्येदमग्र आसीदेकमेवाद्वितीयम्</span></span>
+</a>
+<a class="verse-link" href="verse-457.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 6.2.3</span><span class="bl-mr lang-mr">मंत्र 6.2.3</span></span>
+  <span><span class="deva verse-first">तदैक्षत बहु स्यां प्रजायेयेति तत्तेजोऽसृजत तत्तेज ऐक्षत बहु स्यां प्रजायेयेति तदपोऽसृजत । तस्माद्यत्र क्वच शोचति स्वेदते वा पुरुषस्तेजस एव तदध्यापो जायन्ते</span></span>
+</a>
+<a class="verse-link" href="verse-458.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 6.2.4</span><span class="bl-mr lang-mr">मंत्र 6.2.4</span></span>
+  <span><span class="deva verse-first">ता आप ऐक्षन्त बह्व्यः स्याम प्रजायेमहीति ता अन्नमसृजन्त तस्माद्यत्र क्व च वर्षति तदेव भूयिष्ठमन्नं भवत्यद्भ्य एव तदध्यन्नाद्यं जायते</span></span>
+</a><h3 class="catch"><span class="bl-en lang-en">Khaṇḍa 3 — The Threefold Development</span><span class="bl-mr lang-mr">खण्ड 3 — त्रिवृत्करण</span></h3>
+<a class="verse-link" href="verse-459.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 6.3.1</span><span class="bl-mr lang-mr">मंत्र 6.3.1</span></span>
+  <span><span class="deva verse-first">तेषां खल्वेषां भूतानां त्रीण्येव बीजानि भवन्त्याण्डजं जीवजमुद्भिज्जमिति</span></span>
+</a>
+<a class="verse-link" href="verse-460.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 6.3.2</span><span class="bl-mr lang-mr">मंत्र 6.3.2</span></span>
+  <span><span class="deva verse-first">सेयं देवतैक्षत हन्ताहमिमास्तिस्रो देवता अनेन जीवेनात्मनानुप्रविश्य नामरूपे व्याकरवाणीति</span></span>
+</a>
+<a class="verse-link" href="verse-461.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 6.3.3</span><span class="bl-mr lang-mr">मंत्र 6.3.3</span></span>
+  <span><span class="deva verse-first">तासां त्रिवृतं त्रिवृतमेकैकां करवाणीति सेयं देवतेमास्तिस्रो देवता अनेनैव जीवेनात्मनानुप्रविश्य नामरूपे व्याकरोत्</span></span>
+</a>
+<a class="verse-link" href="verse-462.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 6.3.4</span><span class="bl-mr lang-mr">मंत्र 6.3.4</span></span>
+  <span><span class="deva verse-first">तासां त्रिवृतं त्रिवृतमेकैकामकरोद्यथा तु खलु सोम्येमास्तिस्रो देवतास्त्रिवृत्त्रिवृदेकैका भवति तन्मे विजानीहीति</span></span>
+</a><h3 class="catch"><span class="bl-en lang-en">Khaṇḍa 4 — The Threefold Development further explained</span><span class="bl-mr lang-mr">खण्ड 4 — त्रिवृत्करणाचे अधिक विवरण</span></h3>
+<a class="verse-link" href="verse-463.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 6.4.1</span><span class="bl-mr lang-mr">मंत्र 6.4.1</span></span>
+  <span><span class="deva verse-first">यदग्ने रोहितंरूपं तेजसस्तद्रूपं यच्छुक्लं तदपां यत्कृष्णं तदन्नस्यापागादग्नेरग्नित्वं वाचारम्भणं विकारो नामधेयं त्रीणि रूपाणीत्येव सत्यम्</span></span>
+</a>
+<a class="verse-link" href="verse-464.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 6.4.2</span><span class="bl-mr lang-mr">मंत्र 6.4.2</span></span>
+  <span><span class="deva verse-first">यदादित्यस्य रोहितंरूपं तेजसस्तद्रूपं यच्छुक्लं तदपां यत्कृष्णं तदन्नस्यापागादादित्यादादित्यत्वं वाचारम्भणं विकारो नामधेयं त्रीणि रूपाणीत्येव सत्यम्</span></span>
+</a>
+<a class="verse-link" href="verse-465.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 6.4.3</span><span class="bl-mr lang-mr">मंत्र 6.4.3</span></span>
+  <span><span class="deva verse-first">यच्छन्द्रमसो रोहितंरूपं तेजसस्तद्रूपं यच्छुक्लं तदपां यत्कृष्णं तदन्नस्यापागाच्चन्द्राच्चन्द्रत्वं वाचारम्भणं विकारो नामधेयं त्रीणि रूपाणीत्येव सत्यम्</span></span>
+</a>
+<a class="verse-link" href="verse-466.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 6.4.4</span><span class="bl-mr lang-mr">मंत्र 6.4.4</span></span>
+  <span><span class="deva verse-first">यद्विद्युतो रोहितंरूपं तेजसस्तद्रूपं यच्छुक्लं तदपां यत्कृष्णं तदन्नस्यापागाद्विद्युतो विद्युत्त्वं वाचारम्भणं विकारो नामधेयं त्रीणि रूपाणीत्येव सत्यम्</span></span>
+</a>
+<a class="verse-link" href="verse-467.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 6.4.5</span><span class="bl-mr lang-mr">मंत्र 6.4.5</span></span>
+  <span><span class="deva verse-first">एतद्ध स्म वै तद्विद्वांस आहुः पूर्वे महाशाला महाश्रोत्रिया न नोऽद्य कश्चनाश्रुतममतमविज्ञातमुदाहरिष्यतीति ह्येभ्यो विदांचक्रुः</span></span>
+</a>
+<a class="verse-link" href="verse-468.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 6.4.6</span><span class="bl-mr lang-mr">मंत्र 6.4.6</span></span>
+  <span><span class="deva verse-first">यदु रोहितमिवाभूदिति तेजसस्तद्रूपमिति तद्विदांचक्रुर्यदु शुक्लमिवाभूदित्यपांरूपमिति तद्विदांचक्रुर्यदु कृष्णमिवाभूदित्यन्नस्य रूपमिति तद्विदांचक्रुः</span></span>
+</a>
+<a class="verse-link" href="verse-469.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 6.4.7</span><span class="bl-mr lang-mr">मंत्र 6.4.7</span></span>
+  <span><span class="deva verse-first">यद्वविज्ञातमिवाभूदित्येतासामेव देवतानांसमास इति तद्विदांचक्रुर्यथा तु खलु सोम्येमास्तिस्रो देवताः पुरुषं प्राप्य त्रिवृत्त्रिवृदेकैका भवति तन्मे विजानीहीति</span></span>
+</a><h3 class="catch"><span class="bl-en lang-en">Khaṇḍa 5 — The Threefold Nature of Food</span><span class="bl-mr lang-mr">खण्ड 5 — अन्नाचे त्रिविध स्वरूप</span></h3>
+<a class="verse-link" href="verse-470.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 6.5.1</span><span class="bl-mr lang-mr">मंत्र 6.5.1</span></span>
+  <span><span class="deva verse-first">अन्नमशितं त्रेधा विधीयते तस्य यः स्थविष्ठो धातुस्तत्पुरीषं भवति यो मध्यमस्तन्मांसं योऽणिष्ठस्तन्मनः ॥</span></span>
+</a>
+<a class="verse-link" href="verse-471.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 6.5.2</span><span class="bl-mr lang-mr">मंत्र 6.5.2</span></span>
+  <span><span class="deva verse-first">आपः पीतास्त्रेधा विधीयन्ते तासां यः स्थविष्ठो धातुस्तन्मूत्रं भवति यो मध्यमस्तल्लोहितं योऽणिष्ठः स प्राणः ॥</span></span>
+</a>
+<a class="verse-link" href="verse-472.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 6.5.3</span><span class="bl-mr lang-mr">मंत्र 6.5.3</span></span>
+  <span><span class="deva verse-first">तेजोऽशितं त्रेधा विधीयते तस्य यः स्थविष्ठो धातुस्तदस्थि भवति यो मध्यमः स मज्जा योऽणिष्ठः सा वाक् ॥</span></span>
+</a>
+<a class="verse-link" href="verse-473.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 6.5.4</span><span class="bl-mr lang-mr">मंत्र 6.5.4</span></span>
+  <span><span class="deva verse-first">अन्नमयंहि सोम्य मनः आपोमयः प्राणस्तेजोमयी वागिति भूय एव मा भगवान्विज्ञापयत्विति तथा सोम्येति होवाच ॥</span></span>
+</a><h3 class="catch"><span class="bl-en lang-en">Khaṇḍa 6</span><span class="bl-mr lang-mr">खण्ड 6</span></h3>
+<a class="verse-link" href="verse-474.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 6.6.1</span><span class="bl-mr lang-mr">मंत्र 6.6.1</span></span>
+  <span><span class="deva verse-first">दध्नः सोम्य मथ्यमानस्य योऽणिमा स उर्ध्वः समुदीषति तत्सर्पिर्भवति ॥</span></span>
+</a>
+<a class="verse-link" href="verse-475.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 6.6.2</span><span class="bl-mr lang-mr">मंत्र 6.6.2</span></span>
+  <span><span class="deva verse-first">एवमेव खलु सोम्यान्नस्याश्यमानस्य योऽणिमा स उर्ध्वः समुदीषति तन्मनो भवति ॥</span></span>
+</a>
+<a class="verse-link" href="verse-476.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 6.6.3</span><span class="bl-mr lang-mr">मंत्र 6.6.3</span></span>
+  <span><span class="deva verse-first">अपांसोम्य पीयमानानां योऽणिमा स उर्ध्वः समुदीषति सा प्राणो भवति ॥</span></span>
+</a>
+<a class="verse-link" href="verse-477.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 6.6.4</span><span class="bl-mr lang-mr">मंत्र 6.6.4</span></span>
+  <span><span class="deva verse-first">तेजसः सोम्याश्यमानस्य योऽणिमा स उर्ध्वः समुदीषति सा वाग्भवति ॥</span></span>
+</a>
+<a class="verse-link" href="verse-478.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 6.6.5</span><span class="bl-mr lang-mr">मंत्र 6.6.5</span></span>
+  <span><span class="deva verse-first">अन्नमयं हि सोम्य मन आपोमयः प्राणस्तेजोमयी वागिति भूय एव मा भगवान्विज्ञापयत्विति तथा सोम्येति होवाच ॥</span></span>
+</a><h3 class="catch"><span class="bl-en lang-en">Khaṇḍa 7 — How the Mind consists of Food</span><span class="bl-mr lang-mr">खण्ड 7 — मन अन्नमय कसे आहे</span></h3>
+<a class="verse-link" href="verse-479.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 6.7.1</span><span class="bl-mr lang-mr">मंत्र 6.7.1</span></span>
+  <span><span class="deva verse-first">षोडशकलः सोम्य पुरुषः पञ्चदशाहानि माशीः काममपः पिबापोमयः प्राणो नपिबतो विच्छेत्स्यत इति ॥</span></span>
+</a>
+<a class="verse-link" href="verse-480.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 6.7.2</span><span class="bl-mr lang-mr">मंत्र 6.7.2</span></span>
+  <span><span class="deva verse-first">स ह पञ्चदशाहानि नशाथ हैनमुपससाद किं ब्रवीमि भो इत्यृचः सोम्य यजूंषि सामानीति स होवाच न वै मा प्रतिभान्ति भो इति ॥</span></span>
+</a>
+<a class="verse-link" href="verse-481.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 6.7.3</span><span class="bl-mr lang-mr">मंत्र 6.7.3</span></span>
+  <span><span class="deva verse-first">तं होवाच यथा सोम्य महतोऽभ्या हितस्यैकोऽङ्गारः खद्योतमात्रः परिशिष्टः स्यात्तेन ततोऽपि न बहु दहेदेवंसोम्य ते षोडशानां कलानामेका कलातिशिष्टा स्यात्तयैतर्हि वेदान्नानुभवस्यशानाथ मे विज्ञास्यसीति ॥</span></span>
+</a>
+<a class="verse-link" href="verse-482.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 6.7.4</span><span class="bl-mr lang-mr">मंत्र 6.7.4</span></span>
+  <span><span class="deva verse-first">स हशाथ हैनमुपससाद तं ह यत्किंच पप्रच्छ सर्वंह प्रतिपेदे ॥</span></span>
+</a>
+<a class="verse-link" href="verse-483.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 6.7.5</span><span class="bl-mr lang-mr">मंत्र 6.7.5</span></span>
+  <span><span class="deva verse-first">तं होवाच यथा सोम्य महतोऽभ्याहितस्यैकमङ्गारं खद्योतमात्रं परिशिष्टं तं तृणैरुपसमाधाय प्राज्वलयेत्तेन ततोऽपि बहु दहेत् ॥</span></span>
+</a>
+<a class="verse-link" href="verse-484.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 6.7.6</span><span class="bl-mr lang-mr">मंत्र 6.7.6</span></span>
+  <span><span class="deva verse-first">एवं सोम्य ते षोडशानां कलानामेका कलातिशिष्टाभूत्सान्नेनोपसमाहिता प्राज्वाली तयैतर्हि वेदाननुभवस्यन्नमयंहि सोम्य मन आपोमयः प्राणस्तेजोमयी वागिति तद्धास्य विजज्ञाविति विजज्ञाविति ॥</span></span>
+</a><h3 class="catch"><span class="bl-en lang-en">Khaṇḍa 8 — Concerning Sleep, Hunger, Thirst, and Death</span><span class="bl-mr lang-mr">खण्ड 8 — निद्रा, भूक, तहान आणि मृत्यू यांविषयी</span></h3>
+<a class="verse-link" href="verse-485.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 6.8.1</span><span class="bl-mr lang-mr">मंत्र 6.8.1</span></span>
+  <span><span class="deva verse-first">उद्दालको हारुणिः श्वेतकेतुं पुत्रमुवाच स्वप्नान्तं मे सोम्य विजानीहीति यत्रैतत्पुरुषः स्वपिति नाम सता सोम्य तदा सम्पन्नो भवति स्वमपीतो भवति तस्मादेनं स्वपितीत्याचक्षते स्वंह्यपीतो भवति ॥</span></span>
+</a>
+<a class="verse-link" href="verse-486.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 6.8.2</span><span class="bl-mr lang-mr">मंत्र 6.8.2</span></span>
+  <span><span class="deva verse-first">स यथा शकुनिः सूत्रेण प्रबद्धो दिशं दिशं पतित्वान्यत्रायतनमलब्ध्वा बन्धनमेवोपश्रयत एवमेव खलु सोम्य तन्मनो दिशं दिशं पतित्वान्यत्रायतनमलब्ध्वा प्राणमेवोपश्रयते प्राणबन्धनं हि सोम्य मन इति ॥</span></span>
+</a>
+<a class="verse-link" href="verse-487.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 6.8.3</span><span class="bl-mr lang-mr">मंत्र 6.8.3</span></span>
+  <span><span class="deva verse-first">अशनापिपासे मे सोम्य विजानीहीति यत्रैतत्पुरुषोऽशिशिषति नामाप एव तदशितं नयन्ते तद्यथा गोनायोऽश्वनायः पुरुषनाय इत्येवं तदप आचक्षतेऽशनायेति तत्रैतच्छुङ्गमुत्पतितं सोम्य विजानीहि नेदममूलं भविष्यतीति ॥</span></span>
+</a>
+<a class="verse-link" href="verse-488.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 6.8.4</span><span class="bl-mr lang-mr">मंत्र 6.8.4</span></span>
+  <span><span class="deva verse-first">तस्य क्व मूलं स्यादन्यत्रान्नादेवमेव खलु सोम्यान्नेन शुङ्गेनापो मूलमन्विच्छाद्भिः सोम्य शुङ्गेन तेजो मूलमन्विच्छ तेजसा सोम्य शुङ्गेन सन्मूलमन्विच्छ सन्मूलाः सोम्येमाः सर्वाः प्रजाः सदायतनाः सत्प्रतिष्ठाः ॥</span></span>
+</a>
+<a class="verse-link" href="verse-489.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 6.8.5</span><span class="bl-mr lang-mr">मंत्र 6.8.5</span></span>
+  <span><span class="deva verse-first">अथ यत्रैतत्पुरुषः पिपासति नाम तेज एव तत्पीतं नयते तद्यथा गोनायोऽश्वनायः पुरुषनाय इत्येवं तत्तेज आचष्ट उदन्येति तत्रैतदेव शुङ्गमुत्पतितं सोम्य विजानीहि नेदममूलं भविष्यतीति ॥</span></span>
+</a>
+<a class="verse-link" href="verse-490.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 6.8.6</span><span class="bl-mr lang-mr">मंत्र 6.8.6</span></span>
+  <span><span class="deva verse-first">तस्य क्व मूलं स्यादन्यत्राद्भ्योऽद्भिः सोम्य शुङ्गेन तेजो मूलमन्विच्छ तेजसा सोम्य शुङ्गेन सन्मूलमन्विच्छ सन्मूलाः सोम्येमाः सर्वाः प्रजाः सदायतनाः सत्प्रतिष्ठा यथा नु खलु सोम्येमास्तिस्रो देवताः पुरुषं प्राप्य त्रिवृत्त्रिवृदेकैका भवति तदुक्तं पुरस्तादेव भवत्यस्य सोम्य पुरुषस्य प्रयतो वाङ्मनसि सम्पद्यते मनः प्राणे प्राणस्तेजसि तेजः परस्यां देवतायाम् ॥</span></span>
+</a>
+<a class="verse-link" href="verse-491.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 6.8.7</span><span class="bl-mr lang-mr">मंत्र 6.8.7</span></span>
+  <span><span class="deva verse-first">स य एषोऽणिमैतदात्म्यमिदं सर्वं तत्सत्यं स आत्मा तत्त्वमसि श्वेतकेतो इति भूय एव मा भगवान्विज्ञापयत्विति तथा सोम्येति होवाच ॥</span></span>
+</a><h3 class="catch"><span class="bl-en lang-en">Khaṇḍa 9 — The Absence of Individuality in Deep Sleep</span><span class="bl-mr lang-mr">खण्ड 9 — गाढ झोपेत व्यक्तित्वाचा अभाव</span></h3>
+<a class="verse-link" href="verse-492.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 6.9.1</span><span class="bl-mr lang-mr">मंत्र 6.9.1</span></span>
+  <span><span class="deva verse-first">यथा सोम्य मधु मधुकृतो निस्तिष्ठन्ति नानात्ययानां वृक्षाणांरसान्समवहारमेकतांरसं गमयन्ति ॥</span></span>
+</a>
+<a class="verse-link" href="verse-493.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 6.9.2</span><span class="bl-mr lang-mr">मंत्र 6.9.2</span></span>
+  <span><span class="deva verse-first">ते यथा तत्र न विवेकं लभन्तेऽमुष्याहं वृक्षस्य रसोऽस्म्यमुष्याहं वृक्षस्य रसोऽस्मीत्येवमेव खलु सोम्येमाः सर्वाः प्रजाः सति सम्पद्य न विदुः सति सम्पद्यामह इति ॥</span></span>
+</a>
+<a class="verse-link" href="verse-494.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 6.9.3</span><span class="bl-mr lang-mr">मंत्र 6.9.3</span></span>
+  <span><span class="deva verse-first">त इह व्यघ्रो वा सिंहो वा वृको वा वराहो वा कीटो वा पतङ्गो वा दंशो वा मशको वा यद्यद्भवन्ति तदाभवन्ति ॥</span></span>
+</a>
+<a class="verse-link" href="verse-495.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 6.9.4</span><span class="bl-mr lang-mr">मंत्र 6.9.4</span></span>
+  <span><span class="deva verse-first">स य एषोऽणिमैतदात्म्यमिदं सर्वं तत्सत्यं स आत्मा तत्त्वमसि श्वेतकेतो इति भूय एव मा भगवान्विज्ञापयत्विति तथा सोम्येति होवाच ॥</span></span>
+</a><h3 class="catch"><span class="bl-en lang-en">Khaṇḍa 10 — The Absence of Particularized Consciousness in Deep Sleep</span><span class="bl-mr lang-mr">खण्ड 10 — गाढ झोपेत विशिष्ट चेतनेचा अभाव</span></h3>
+<a class="verse-link" href="verse-496.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 6.10.1</span><span class="bl-mr lang-mr">मंत्र 6.10.1</span></span>
+  <span><span class="deva verse-first">इमाः सोम्य नद्यः पुरस्तात्प्राच्यः स्यन्दन्ते पश्चात्प्रतीच्यस्ताः समुद्रात्समुद्रमेवापियन्ति स समुद्र एव भवति ता यथा तत्र न विदुरियमहमस्मीयमहमस्मीति ॥</span></span>
+</a>
+<a class="verse-link" href="verse-497.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 6.10.2</span><span class="bl-mr lang-mr">मंत्र 6.10.2</span></span>
+  <span><span class="deva verse-first">एवमेव खलु सोम्येमाः सर्वाः प्रजाः सत आगम्य न विदुः सत आगच्छामह इति त इह व्याघ्रो वा सिंहो वा वृको वा वराहो वा कीटो वा पतङ्गो वा दंशो वा मशको वा यद्यद्भवन्ति तदाभवन्ति ॥</span></span>
+</a>
+<a class="verse-link" href="verse-498.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 6.10.3</span><span class="bl-mr lang-mr">मंत्र 6.10.3</span></span>
+  <span><span class="deva verse-first">स य एषोऽणिमैतदात्म्यमिदं सर्वं तत्सत्यं स आत्मा तत्त्वमसि श्वेतकेतो इति भूय एव मा भगवान्विज्ञापयत्विति तथा सोम्येति होवाच ॥</span></span>
+</a><h3 class="catch"><span class="bl-en lang-en">Khaṇḍa 11</span><span class="bl-mr lang-mr">खण्ड 11</span></h3>
+<a class="verse-link" href="verse-499.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 6.11.1</span><span class="bl-mr lang-mr">मंत्र 6.11.1</span></span>
+  <span><span class="deva verse-first">अस्य सोम्य महतो वृक्षस्य यो मूलेऽभ्याहन्याज्जीवन्स्रवेद्यो मध्येऽभ्याहन्याज्जीवन्स्रवेद्योऽग्रेऽभ्याहन्याज्जीवन्स्रवेत्स एष जीवेनात्मनानुप्रभूतः पेपीयमानो मोदमानस्तिष्ठति ॥</span></span>
+</a>
+<a class="verse-link" href="verse-500.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 6.11.2</span><span class="bl-mr lang-mr">मंत्र 6.11.2</span></span>
+  <span><span class="deva verse-first">अस्य यदेकां शाखां जीवो जहात्यथ सा शुष्यति द्वितीयां जहात्यथ सा शुष्यति तृतीयां जहात्यथ सा शुष्यति सर्वं जहाति सर्वः शुष्यति ॥</span></span>
+</a>
+<a class="verse-link" href="verse-501.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 6.11.3</span><span class="bl-mr lang-mr">मंत्र 6.11.3</span></span>
+  <span><span class="deva verse-first">एवमेव खलु सोम्य विद्धीति होवाच जीवापेतं वाव किलेदं म्रियते न जीवो म्रियते इति स य एषोऽणिमैतदात्म्यमिदं सर्वं तत्सत्यं स आत्मा तत्त्वमसि श्वेतकेतो इति भूय एव मा भगवान्विज्ञापयत्विति तथा सोम्येति होवाच ॥</span></span>
+</a><h3 class="catch"><span class="bl-en lang-en">Khaṇḍa 12</span><span class="bl-mr lang-mr">खण्ड 12</span></h3>
+<a class="verse-link" href="verse-502.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 6.12.1</span><span class="bl-mr lang-mr">मंत्र 6.12.1</span></span>
+  <span><span class="deva verse-first">न्यग्रोधफलमत आहरेतीदं भगव इति भिन्द्धीति भिन्नं भगव इति किमत्र पश्यसीत्यण्व्य इवेमा धाना भगव इत्यासामङ्गैकां भिन्द्धीति भिन्ना भगव इति किमत्र पश्यसीति न किंचन भगव इति ॥</span></span>
+</a>
+<a class="verse-link" href="verse-503.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 6.12.2</span><span class="bl-mr lang-mr">मंत्र 6.12.2</span></span>
+  <span><span class="deva verse-first">तं होवाच यं वै सोम्यैतमणिमानं न निभालयस एतस्य वै सोम्यैषोऽणिम्न एवं महान्यग्रोधस्तिष्ठति श्रद्धत्स्व सोम्येति ॥</span></span>
+</a>
+<a class="verse-link" href="verse-504.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 6.12.3</span><span class="bl-mr lang-mr">मंत्र 6.12.3</span></span>
+  <span><span class="deva verse-first">स य एषोऽणिमैतदात्म्यमिदं सर्वं तत्सत्यं स आत्मा तत्त्वमसि श्वेतकेतो इति भूय एव मा भगवान्विज्ञापयत्विति तथा सोम्येति होवाच ॥</span></span>
+</a><h3 class="catch"><span class="bl-en lang-en">Khaṇḍa 13 — The Invisibility of an Existent Object</span><span class="bl-mr lang-mr">खण्ड 13 — अस्तित्वात असलेल्या वस्तूचे अदृश्यत्व</span></h3>
+<a class="verse-link" href="verse-505.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 6.13.1</span><span class="bl-mr lang-mr">मंत्र 6.13.1</span></span>
+  <span><span class="deva verse-first">लवणमेतदुदकेऽवधायाथ मा प्रातरुपसीदथा इति स ह तथा चकार तं होवाच यद्दोषा लवणमुदकेऽवाधा अङ्ग तदाहरेति तद्धावमृश्य न विवेद ॥</span></span>
+</a>
+<a class="verse-link" href="verse-506.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 6.13.2</span><span class="bl-mr lang-mr">मंत्र 6.13.2</span></span>
+  <span><span class="deva verse-first">यथा विलीनमेवाङ्गास्यान्तादाचामेति कथमिति लवणमिति मध्यादाचामेति कथमिति लवणमित्यन्तादाचामेति कथमिति लवणमित्यभिप्रास्यैतदथ मोपसीदथा इति तद्ध तथा चकार तच्छश्वत्संवर्तते तं होवाचात्र वाव किल तत्सोम्य न निभालयसेऽत्रैव किलेति ॥</span></span>
+</a>
+<a class="verse-link" href="verse-507.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 6.13.3</span><span class="bl-mr lang-mr">मंत्र 6.13.3</span></span>
+  <span><span class="deva verse-first">स य एषोऽणिमैतदात्म्यमिदं सर्वं तत्सत्यं स आत्मा तत्त्वमसि श्वेतकेतो इति भूय एव मा भगवान्विज्ञापयत्विति तथा सोम्येति होवाच ॥</span></span>
+</a><h3 class="catch"><span class="bl-en lang-en">Khaṇḍa 14 — The Means of Self-Knowledge</span><span class="bl-mr lang-mr">खण्ड 14 — आत्मज्ञानाचे साधन</span></h3>
+<a class="verse-link" href="verse-508.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 6.14.1</span><span class="bl-mr lang-mr">मंत्र 6.14.1</span></span>
+  <span><span class="deva verse-first">यथा सोम्य पुरुषं गन्धारेभ्योऽभिनद्धाक्षमानीय तं ततोऽतिजने विसृजेत्स यथा तत्र प्राङ्वोदङ्वाधराङ्वा प्रत्यङ्वा प्रध्मायीताभिनद्धाक्ष आनीतोऽभिनद्धाक्षो विसृष्टः ॥</span></span>
+</a>
+<a class="verse-link" href="verse-509.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 6.14.2</span><span class="bl-mr lang-mr">मंत्र 6.14.2</span></span>
+  <span><span class="deva verse-first">तस्य यथाभिनहनं प्रमुच्य प्रब्रूयादेतां दिशं गन्धारा एतां दिशं व्रजेति स ग्रामाद्ग्रामं पृच्छन्पण्डितो मेधावी गन्धारानेवोपसम्पद्येतैवमेवेहाचार्यवान्पुरुषो वेद तस्य तावदेव चिरं यावन्न विमोक्ष्येऽथ सम्पत्स्य इति ॥</span></span>
+</a>
+<a class="verse-link" href="verse-510.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 6.14.3</span><span class="bl-mr lang-mr">मंत्र 6.14.3</span></span>
+  <span><span class="deva verse-first">स य एषोऽणिमैतदात्म्यमिदं सर्वं तत्सत्यं स आत्मा तत्त्वमसि श्वेतकेतो इति भूय एव मा भगवान्विज्ञापयत्विति तथा सोम्येति होवाच ॥</span></span>
+</a><h3 class="catch"><span class="bl-en lang-en">Khaṇḍa 15 — Ultimate Liberation</span><span class="bl-mr lang-mr">खण्ड 15 — परम मुक्ती</span></h3>
+<a class="verse-link" href="verse-511.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 6.15.1</span><span class="bl-mr lang-mr">मंत्र 6.15.1</span></span>
+  <span><span class="deva verse-first">पुरुषं सोम्योतोपतापिनं ज्ञातयः पर्युपासते जानासि मां जानासि मामिति तस्य यावन्न वाङ्मनसि सम्पद्यते मनः प्राणे प्राणस्तेजसि तेजः परस्यां देवतायां तावज्जानाति ॥</span></span>
+</a>
+<a class="verse-link" href="verse-512.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 6.15.2</span><span class="bl-mr lang-mr">मंत्र 6.15.2</span></span>
+  <span><span class="deva verse-first">अथ यदास्य वाङ्मनसि सम्पद्यते मनः प्राणे प्राणस्तेजसि तेजः परस्यां देवतायामथ न जानाति ॥</span></span>
+</a>
+<a class="verse-link" href="verse-513.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 6.15.3</span><span class="bl-mr lang-mr">मंत्र 6.15.3</span></span>
+  <span><span class="deva verse-first">स य एषोऽणिमैतदात्म्यमिदं सर्वं तत् सत्यं स आत्मा तत्त्वमसि श्वेतकेतो इति भूय एव मा भगवान्विज्ञापयत्विति तथा सोम्येति होवाच ॥</span></span>
+</a><h3 class="catch"><span class="bl-en lang-en">Khaṇḍa 16</span><span class="bl-mr lang-mr">खण्ड 16</span></h3>
+<a class="verse-link" href="verse-514.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 6.16.1</span><span class="bl-mr lang-mr">मंत्र 6.16.1</span></span>
+  <span><span class="deva verse-first">पुरुषं सोम्योत हस्तगृहीतमानयन्त्यपहार्षीत् स्तेयमकार्षीत्परशुमस्मै तपतेति स यदि तस्य कर्ता भवति तत एवानृतमात्मानं कुरुते सोऽनृताभिसंधोऽनृतेनात्मानमन्तर्धाय परशुं तप्तं प्रतिगृह्णाति स दह्यतेऽथ हन्यते ॥</span></span>
+</a>
+<a class="verse-link" href="verse-515.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 6.16.2</span><span class="bl-mr lang-mr">मंत्र 6.16.2</span></span>
+  <span><span class="deva verse-first">अथ यदि तस्याकर्ता भवति तत एव सत्यमात्मानं कुरुते स सत्याभिसंधः सत्येनात्मानमन्तर्धाय परशुं तप्तं प्रतिगृह्णाति स न दह्यतेऽथ मुच्यते ॥</span></span>
+</a>
+<a class="verse-link" href="verse-516.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 6.16.3</span><span class="bl-mr lang-mr">मंत्र 6.16.3</span></span>
+  <span><span class="deva verse-first">स यथा तत्र नादाह्येतैतदात्म्यमिदं सर्वं तत्सत्यं स आत्मा तत्त्वमसि श्वेतकेतो इति तद्धास्य विजज्ञाविति विजज्ञाविति ॥</span></span>
+</a>
+<div class="pagenav"><a href="../adhyaya-05/index.html"><div class="lbl">&larr; Previous chapter</div><div>Chapter 5 — The Five Fires and the Two Paths</div></a><a class="next" href="../adhyaya-07/index.html"><div class="lbl">Next chapter &rarr;</div><div>Chapter 7 — The Bhūmā-vidyā: Nārada and Sanatkumāra</div></a></div>
+
+<div class="jayjay end deva">॥ ॐ आप्यायन्तु ममाङ्गानि ॥</div>
+<div class="footer"><span class="bl-en lang-en">Chāndogya Upaniṣad Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">छान्दोग्य उपनिषद अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'chandogya-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+<script>(function(){document.querySelectorAll('form.goto').forEach(function(f){f.addEventListener('submit',function(e){e.preventDefault();
+var k=parseInt(f.k.value,10),m=parseInt(f.getAttribute('data-max'),10);
+if(!k||k<1||k>m){f.k.setCustomValidity('1–'+m);f.k.reportValidity();return;}f.k.setCustomValidity('');
+location.href=f.getAttribute('data-pat').replace('{k}',k);});});})();</script>
+</body>
+</html>

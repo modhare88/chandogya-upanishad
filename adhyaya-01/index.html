@@ -1,0 +1,603 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chapter 1 — The Udgītha: Om, Essence of Essences — Chāndogya Upaniṣad</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+.pair-mr{display:block;margin-top:.45rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+.bhashya{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 1rem}
+.bhashya .bhashya-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;
+  color:var(--muted);margin-bottom:.5rem}
+.bhashya .deva{font-size:1.08rem;line-height:2}
+.chandas{font-size:.9rem;color:var(--muted)}
+table.facts,table.tbl{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.98rem}
+table.facts th,table.facts td,table.tbl th,table.tbl td{border:1px solid var(--border);
+  padding:.55rem .8rem;text-align:left;vertical-align:top;background:var(--card)}
+table.facts th{width:11rem;color:var(--accent);background:var(--accent-soft);font-weight:bold}
+table.tbl th{color:var(--accent);background:var(--accent-soft)}
+.about-card{display:block;background:#f7f1e3;border:1px solid var(--gold);border-radius:12px;
+  padding:1.2rem 1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink)}
+.about-card:hover{border-color:var(--accent)}
+.about-card h3{margin:0 0 .3rem;color:var(--accent);font-size:1.25rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/.glance{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:.9rem 1.1rem;margin:1rem 0}
+.glance h3{margin:.1rem 0 .4rem;font-size:1.05rem;color:var(--accent)}.glance ul{margin:.2rem 0 0;padding-left:1.2rem}.glance li{margin:.25rem 0}.glance a{color:var(--accent)}
+body[data-lang="both"] .crumb .bl-mr,body[data-lang="both"] .here .bl-mr,body[data-lang="both"] th .bl-mr,body[data-lang="both"] h2 .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .crumb .bl-mr::before,body[data-lang="both"] .here .bl-mr::before,body[data-lang="both"] th .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] h2 .bl-mr::before{content:" / ";opacity:.6}/*IDX-CSS*/
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../index.html"><span>&#x0950;</span> Chāndogya Upaniṣad Study</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ ॐ आप्यायन्तु ममाङ्गानि ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Chāndogya</span><span class="bl-mr lang-mr">छान्दोग्य</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Chapter 1 — The Udgītha: Om, Essence of Essences</span><span class="bl-mr lang-mr">अध्याय 1 — उद्गीथ: ओंकार, सर्व सारांचे सार</span></span>
+</div>
+<h1><span class="bl-en lang-en">Chapter 1 — The Udgītha: Om, Essence of Essences</span><span class="bl-mr lang-mr">अध्याय 1 — उद्गीथ: ओंकार, सर्व सारांचे सार</span></h1>
+<div class="deva" style="font-size:1.4rem;color:var(--muted)">प्रथमोऽध्यायः</div>
+<p class="meta">The Chāndogya opens at the sacrificial chant: Om, essence of all essences, is to be worshipped as the udgītha — through the breath, the sun and the person in the eye · Units 1.1.1–1.13.4 &middot; 13 khaṇḍas &middot; 104 mantras</p>
+<div class="lang-en"><div class="trans-label">English</div><p>The Chāndogya begins where the Sāmaveda begins — with the chant. &#x27;One should worship Om, this syllable, as the udgītha&#x27;: Om is the essence of a rising chain — earth, water, plants, man, speech, Ṛk, Sāma — and the udgītha is the best and highest of all essences (1.1). The chapter first watches the faculties fail: in the old war of gods and demons, smell, speech, sight, hearing and mind were each worshipped as the udgītha and each was pierced by evil; only the chief prāṇa in the mouth, against which the demons shattered like clay dashed against stone, proved invulnerable (1.2). The meditation then widens — to the sun and the breaths, to the very syllables ut-gī-tha (1.3), to Om as the gods&#x27; refuge from death (1.4) — and rises to the golden person in the sun, lotus-eyed, called Ut because he has risen above all evil, and to the person in the eye (1.5–7). Teachers test the doctrine in debate: Śilaka, Dālbhya and Pravāhaṇa trace the Sāman&#x27;s support down through voice, breath, food and water to space (1.8–9). Then story: starving Uṣasti silences three chanting priests and names their deities — prāṇa, the sun, food (1.10–11). Even dogs sing the udgītha to the sun to beg their dinner (1.12), and the chapter ends by cataloguing the stobha syllables, the wordless hum of the chant itself (1.13).</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>छान्दोग्याचा प्रारंभ तिथूनच होतो जिथून सामवेदाचा होतो — गायनापासून. &#x27;या ओंकार अक्षराची उद्गीथ म्हणून उपासना करावी&#x27;: ओंकार म्हणजे वर चढत जाणाऱ्या साखळीचे सार — पृथ्वी, जल, वनस्पती, पुरुष, वाणी, ऋक्, साम — आणि उद्गीथ हे सर्व सारांपैकी श्रेष्ठ व सर्वोच्च आहे (1.1). हा अध्याय आधी इंद्रियांचे अपयश पाहतो: देव-असुरांच्या प्राचीन युद्धात गंध, वाणी, दृष्टी, श्रवण आणि मन या प्रत्येकाची उद्गीथ म्हणून उपासना केली गेली आणि प्रत्येकाला पापाने वेधले; फक्त मुखातील मुख्य प्राण, ज्याच्यावर आदळून असुर दगडावर आपटलेल्या मातीच्या ढेकळांसारखे चूर झाले, तोच अभेद्य ठरला (1.2). मग हे ध्यान विस्तारते — सूर्य व प्राणांकडे, उत्-गी-थ या अक्षरांकडेच (1.3), मृत्यूपासून देवांचे आश्रयस्थान असलेल्या ओंकाराकडे (1.4) — आणि सूर्यामधील सुवर्ण पुरुषाकडे चढते, कमलनयनाकडे, जो सर्व पापांच्या वर उठला म्हणून उत् म्हटला जातो, आणि नेत्रातील पुरुषाकडे (1.5–7). गुरू वादविवादात या तत्त्वाची परीक्षा घेतात: शिलक, दाल्भ्य आणि प्रवाहण सामाचा आधार वाणी, प्राण, अन्न व जल यांच्यातून शोधत आकाशापर्यंत पोहोचतात (1.8–9). मग कथा: भुकेलेला उषस्त तीन गायन करणाऱ्या ऋत्विजांना गप्प करतो आणि त्यांच्या देवता सांगतो — प्राण, सूर्य, अन्न (1.10–11). अगदी कुत्रेसुद्धा आपले जेवण मागण्यासाठी सूर्याला उद्गीथ गातात (1.12), आणि अध्यायाचा शेवट स्तोभ अक्षरांच्या — गायनाच्याच निर्शब्द गुंजनाच्या — सूचीने होतो (1.13).</p></div>
+<ul class="themes lang-en"><li>&#x27;Worship Om, this syllable, as the udgītha&#x27; — Om, the essence of all essences (1.1.1–3)</li><li>Speech is Ṛk, prāṇa is Sāma, and Om is the udgītha — the pair united in one syllable (1.1.5–6)</li><li>The chief prāṇa alone withstands the demons — &#x27;like chunks of earth dashed against stone&#x27; (1.2.7–8)</li><li>The golden person in the sun and in the eye, risen above all evil (1.6.6–8; 1.7.5)</li><li>The great debate: the Sāman&#x27;s support traced down to space (1.8–9)</li><li>Uṣasti&#x27;s warning to the priests: &#x27;If you chant without knowing the deity, your head will fall&#x27; (1.10.9–11)</li><li>The udgītha of the dogs, and the thirteen stobha syllables (1.12–13)</li></ul><ul class="themes lang-mr"><li>&#x27;या ओंकार अक्षराची उद्गीथ म्हणून उपासना करावी&#x27; — ओंकार, सर्व सारांचा सार (1.1.1–3)</li><li>वाणी म्हणजे ऋक्, प्राण म्हणजे साम, आणि ओंकार म्हणजे उद्गीथ — हे जोडपे एका अक्षरात एकवटलेले (1.1.5–6)</li><li>मुख्य प्राण एकटाच असुरांना तोंड देतो — &#x27;दगडावर आपटलेल्या मातीच्या ढेकळांसारखे&#x27; (1.2.7–8)</li><li>सूर्यातील आणि नेत्रातील सुवर्ण पुरुष, सर्व पापांच्या वर उठलेला (1.6.6–8; 1.7.5)</li><li>महान वाद: सामाचा आधार शोधत आकाशापर्यंत (1.8–9)</li><li>उषस्तचा ऋत्विजांना इशारा: &#x27;देवता न जाणता गायलात तर तुमचे डोके पडेल&#x27; (1.10.9–11)</li><li>कुत्र्यांचा उद्गीथ, आणि तेरा स्तोभ अक्षरे (1.12–13)</li></ul>
+<form class="goto" data-pat="verse-{k}.html" data-max="104"><span><span class="bl-en lang-en">Go to</span><span class="bl-mr lang-mr">येथे जा</span>:</span><label><span class="bl-en lang-en">mantra</span><span class="bl-mr lang-mr">मंत्र</span> <input name="k" type="number" min="1" max="104" required></label><button type="submit"><span class="bl-en lang-en">Go</span><span class="bl-mr lang-mr">जा</span></button></form>
+<h2><span class="bl-en lang-en">Mantras</span><span class="bl-mr lang-mr">मंत्र</span></h2>
+<h3 class="catch"><span class="bl-en lang-en">Khaṇḍa 1</span><span class="bl-mr lang-mr">खण्ड 1</span></h3>
+<a class="verse-link" href="verse-1.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.1.1</span><span class="bl-mr lang-mr">मंत्र 1.1.1</span></span>
+  <span><span class="deva verse-first">ओम् इत्येतदक्षरमुद्गीथमुपासीत। ओमिति ह्युद्गायति तस्योपव्याख्यानम्॥</span></span>
+</a>
+<a class="verse-link" href="verse-2.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.1.2</span><span class="bl-mr lang-mr">मंत्र 1.1.2</span></span>
+  <span><span class="deva verse-first">एषां भूतानां पृथिवी रसः पृथिव्या आपो रसः। अपामोषधयो रस ओषधीनां पुरुषो रसः पुरुषस्य वाग्रसो वाच ऋग्रस ऋचः साम रसः साम्न उद्गीथो रसः॥</span></span>
+</a>
+<a class="verse-link" href="verse-3.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.1.3</span><span class="bl-mr lang-mr">मंत्र 1.1.3</span></span>
+  <span><span class="deva verse-first">स एष रसानां रसतमः परमः परार्ध्योऽष्टमो यदुद्गीथः॥</span></span>
+</a>
+<a class="verse-link" href="verse-4.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.1.4</span><span class="bl-mr lang-mr">मंत्र 1.1.4</span></span>
+  <span><span class="deva verse-first">कतमा कतमर्क्कतमत्कतमत्साम कतमः कतम उद्गीथ इति विमृष्टं भवति॥</span></span>
+</a>
+<a class="verse-link" href="verse-5.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.1.5</span><span class="bl-mr lang-mr">मंत्र 1.1.5</span></span>
+  <span><span class="deva verse-first">वागेवर्क्प्राणः सामोमित्येतदक्षरमुद्गीथः। तद्वा एतन्मिथुनं यद्वाक्च प्राणश्चर्क्च साम च॥</span></span>
+</a>
+<a class="verse-link" href="verse-6.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.1.6</span><span class="bl-mr lang-mr">मंत्र 1.1.6</span></span>
+  <span><span class="deva verse-first">तदेतन्मिथुनमोमित्येतस्मिन्नक्षरे सं सृज्यते यदा वै मिथुनौ समागच्छत आपयतो वै तावन्योन्यस्य कामम्॥</span></span>
+</a>
+<a class="verse-link" href="verse-7.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.1.7</span><span class="bl-mr lang-mr">मंत्र 1.1.7</span></span>
+  <span><span class="deva verse-first">आपयिता ह वै कामानां भवति य एतदेवं विद्वानक्षरमुद्गीथमुपास्ते॥</span></span>
+</a>
+<a class="verse-link" href="verse-8.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.1.8</span><span class="bl-mr lang-mr">मंत्र 1.1.8</span></span>
+  <span><span class="deva verse-first">तद्वा एतदनुज्ञाक्षरं यद्धि किञ्चानुजानात्योमित्येव तदाहैषो एव समृद्धिर्यदनुज्ञा समर्धयिता ह वै कामानां भवति य एतदेवं विद्वानक्षरमुद्गीथमुपास्ते॥</span></span>
+</a>
+<a class="verse-link" href="verse-9.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.1.9</span><span class="bl-mr lang-mr">मंत्र 1.1.9</span></span>
+  <span><span class="deva verse-first">तेनेयं त्रयीविद्या वर्तते ओमित्याश्रावयत्योमिति शंसत्योमित्युद्गायत्येतस्यैवाक्षरस्यापचित्यै महिम्ना रसेन॥</span></span>
+</a>
+<a class="verse-link" href="verse-10.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.1.10</span><span class="bl-mr lang-mr">मंत्र 1.1.10</span></span>
+  <span><span class="deva verse-first">तेनोभौ कुरुतो यश्चैतदेवं वेद यश्च न वेद। नाना तु विद्या चाविद्या च यदेव विद्यया करोति श्रद्धयोपनिषदा तदेव वीर्यवत्तरं भवतीति खल्वेतस्यैवाक्षरस्योपव्याख्यानं भवति॥</span></span>
+</a><h3 class="catch"><span class="bl-en lang-en">Khaṇḍa 2</span><span class="bl-mr lang-mr">खण्ड 2</span></h3>
+<a class="verse-link" href="verse-11.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.2.1</span><span class="bl-mr lang-mr">मंत्र 1.2.1</span></span>
+  <span><span class="deva verse-first">देवासुरा ह वै यत्र संयेतिरे उभये प्राजापत्यास्तद्ध देवा उद्गीथमाजह्रुरनेनैनानभिभविष्याम इति॥</span></span>
+</a>
+<a class="verse-link" href="verse-12.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.2.2</span><span class="bl-mr lang-mr">मंत्र 1.2.2</span></span>
+  <span><span class="deva verse-first">ते ह नासिक्यं प्राणमुद्गीथमुपासाञ्चक्रिरे तं हासुराः पाप्मना विविधुस्तस्मात्तेनोभयं जिघ्रति सुरभि च दुर्गन्धि च पाप्मना ह्येष विद्धः॥</span></span>
+</a>
+<a class="verse-link" href="verse-13.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.2.3</span><span class="bl-mr lang-mr">मंत्र 1.2.3</span></span>
+  <span><span class="deva verse-first">अथ ह वाचम् उद्गीथम् उपासाञ्चक्रिरे तां हासुराः पाप्मना विविधुस्तस्मात्तयोभयं वदति सत्यं चानृतं च पाप्मना ह्येषा विद्धा॥</span></span>
+</a>
+<a class="verse-link" href="verse-14.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.2.4</span><span class="bl-mr lang-mr">मंत्र 1.2.4</span></span>
+  <span><span class="deva verse-first">अथ ह चक्षुर् उद्गीथम् उपासाञ्चक्रिरे तद्धासुराः पाप्मना विविधुस्तस्मात्तेनोभयं पश्यति दर्शनीयं चादर्शनीयं च पाप्मना ह्येतद्विद्धम्॥</span></span>
+</a>
+<a class="verse-link" href="verse-15.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.2.5</span><span class="bl-mr lang-mr">मंत्र 1.2.5</span></span>
+  <span><span class="deva verse-first">अथ ह श्रोत्रम् उद्गीथम् उपासाञ्चक्रिरे तद्धासुराः पाप्मना विविधुस्तस्मात्तेनोभयं शृणोति श्रवणीयं चाश्रवणीयं च पाप्मना ह्येतद्विद्धम्॥</span></span>
+</a>
+<a class="verse-link" href="verse-16.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.2.6</span><span class="bl-mr lang-mr">मंत्र 1.2.6</span></span>
+  <span><span class="deva verse-first">अथ ह मन उद्गीथम् उपासाञ्चक्रिरे तद्धासुराः पाप्मना विविधुस्तस्मात्तेनोभयं सङ्कल्पते सङ्कल्पनीयं चासङ्कल्पनीयं च पाप्मना ह्येतद्विद्धम्॥</span></span>
+</a>
+<a class="verse-link" href="verse-17.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.2.7</span><span class="bl-mr lang-mr">मंत्र 1.2.7</span></span>
+  <span><span class="deva verse-first">अथ ह य एवायं मुख्यः प्राणस्तमुद्गीथमुपासाञ्चक्रिरे तं हासुरा ऋत्वा विदध्वंसुर्यथाश्मानमाखणमृत्वा विध्वंसेतैवम्॥</span></span>
+</a>
+<a class="verse-link" href="verse-18.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.2.8</span><span class="bl-mr lang-mr">मंत्र 1.2.8</span></span>
+  <span><span class="deva verse-first">यथाश्मानमाखणमृत्वा विध्वंसत एवं हैव स विध्वंसते य एवंविदि पापं कामयते यश्चैनमभिदासति स एषोऽश्माखणः॥</span></span>
+</a>
+<a class="verse-link" href="verse-19.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.2.9</span><span class="bl-mr lang-mr">मंत्र 1.2.9</span></span>
+  <span><span class="deva verse-first">नैवैतेन सुरभि न दुर्गन्धि विजानात्यपहतपाप्मा ह्येष तेन यदश्नाति यत्पिबति तेनेतरान्प्राणानवति एतमु एवान्ततोऽवित्त्वोत्क्रामति व्याददात्येवान्तत इति॥</span></span>
+</a>
+<a class="verse-link" href="verse-20.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.2.10</span><span class="bl-mr lang-mr">मंत्र 1.2.10</span></span>
+  <span><span class="deva verse-first">तं हाङ्गिरा उद्गीथमुपासाञ्चक्र एतमु एवाङ्गिरसं मन्यन्तेऽङ्गानां यद्रसः॥</span></span>
+</a>
+<a class="verse-link" href="verse-21.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.2.11</span><span class="bl-mr lang-mr">मंत्र 1.2.11</span></span>
+  <span><span class="deva verse-first">तेन तं ह बृहस्पतिरुद्गीथमुपासाञ्चक्र एतमु एव बृहस्पतिं मन्यन्ते वाग्घि बृहती तस्या एष पतिः॥</span></span>
+</a>
+<a class="verse-link" href="verse-22.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.2.12</span><span class="bl-mr lang-mr">मंत्र 1.2.12</span></span>
+  <span><span class="deva verse-first">तेन तं हायास्य उद्गीथमुपासाञ्चक्र एतमु एवायास्यं मन्यन्त आस्याद्यदयते॥</span></span>
+</a>
+<a class="verse-link" href="verse-23.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.2.13</span><span class="bl-mr lang-mr">मंत्र 1.2.13</span></span>
+  <span><span class="deva verse-first">तेन तं ह बको दाल्भ्यो विदाञ्चकार। स ह नैमिशीयानामुद्गाता बभूव स ह स्मैभ्यः कामानागायति॥</span></span>
+</a>
+<a class="verse-link" href="verse-24.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.2.14</span><span class="bl-mr lang-mr">मंत्र 1.2.14</span></span>
+  <span><span class="deva verse-first">आगाता ह वै कामानां भवति य एतदेवं विद्वानक्षरमुद्गीथमुपास्त इत्यध्यात्मम्॥</span></span>
+</a><h3 class="catch"><span class="bl-en lang-en">Khaṇḍa 3</span><span class="bl-mr lang-mr">खण्ड 3</span></h3>
+<a class="verse-link" href="verse-25.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.3.1</span><span class="bl-mr lang-mr">मंत्र 1.3.1</span></span>
+  <span><span class="deva verse-first">अथाधिदैवतं य एवासौ तपति तमुद्गीथमुपासीतोद्यन्वा एष प्रजाभ्य उद्गायति। उद्यँस्तमो भयमपहन्त्यपहन्ता ह वै भयस्य तमसो भवति य एवं वेद॥</span></span>
+</a>
+<a class="verse-link" href="verse-26.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.3.2</span><span class="bl-mr lang-mr">मंत्र 1.3.2</span></span>
+  <span><span class="deva verse-first">समान उ एवायं चासौ चोष्णोऽयमुष्णोऽसौ स्वर इतीममाचक्षते स्वर इति प्रत्यास्वर इत्यमुं तस्माद्वा एतमिमममुं चोद्गीथमुपासीत॥</span></span>
+</a>
+<a class="verse-link" href="verse-27.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.3.3</span><span class="bl-mr lang-mr">मंत्र 1.3.3</span></span>
+  <span><span class="deva verse-first">अथ खलु व्यानमेवोद्गीथमुपासीत यद्वै प्राणिति स प्राणो यदपानिति सोऽपानः। अथ यः प्राणापानयोः सन्धिः स व्यानो यो व्यानः सा वाक्। तस्मादप्राणन्ननपानन्वाचमभिव्याहरति॥</span></span>
+</a>
+<a class="verse-link" href="verse-28.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.3.4</span><span class="bl-mr lang-mr">मंत्र 1.3.4</span></span>
+  <span><span class="deva verse-first">या वाक्-सर्क् तस्मादप्राणन्ननपानन्नृचमभिव्याहरति यर्क्तत्साम तस्मादप्राणन्ननपानन्साम गायति यत्साम स उद्गीथस्तस्मादप्राणन्ननपानन्नुद्गायति॥</span></span>
+</a>
+<a class="verse-link" href="verse-29.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.3.5</span><span class="bl-mr lang-mr">मंत्र 1.3.5</span></span>
+  <span><span class="deva verse-first">अतो यान्यन्यानि वीर्यवन्ति कर्माणि यथाग्नेर्मन्थनमाजेः सरणं दृढस्य धनुष आयमनमप्राणन्ननपानंस्तानि करोत्येतस्य हेतोर्व्यानमेवोद्गीथमुपासीत॥</span></span>
+</a>
+<a class="verse-link" href="verse-30.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.3.6</span><span class="bl-mr lang-mr">मंत्र 1.3.6</span></span>
+  <span><span class="deva verse-first">अथ खलूद्गीथाक्षराण्युपासीतोद्गीथ इति प्राण एवोत्प्राणेन ह्युत्तिष्ठति वाग्गीर्वाचो ह गिर इत्याचक्षतेऽन्नं थमन्ने हीदं सर्वं स्थितम्॥</span></span>
+</a>
+<a class="verse-link" href="verse-31.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.3.7</span><span class="bl-mr lang-mr">मंत्र 1.3.7</span></span>
+  <span><span class="deva verse-first">द्यौरेवोदन्तरिक्षं गीः पृथिवी थमादित्य एवोद्वायुर्गीरग्निस्थं सामवेद एवोद्यजुर्वेदो गीरर्ऋग्वेदस्थं दुग्धेऽस्मै वाग्दोहं यो वाचो दोहोऽन्नवानन्नादो भवति य एतान्येवं विद्वानुद्गीथाक्षराण्युपास्त उद्गीथ इति॥</span></span>
+</a>
+<a class="verse-link" href="verse-32.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.3.8</span><span class="bl-mr lang-mr">मंत्र 1.3.8</span></span>
+  <span><span class="deva verse-first">अथ खल्वाशीःसमृद्धिरुपसरणानीत्युपासीत येन साम्ना स्तोष्यन्स्यात्तत्सामोपधावेत्॥</span></span>
+</a>
+<a class="verse-link" href="verse-33.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.3.9</span><span class="bl-mr lang-mr">मंत्र 1.3.9</span></span>
+  <span><span class="deva verse-first">यस्यामृचि तामृचं यदार्षेयं तमृषिं यां देवतामभिष्टोष्यन्स्यात्तां देवतामुपधावेत्॥</span></span>
+</a>
+<a class="verse-link" href="verse-34.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.3.10</span><span class="bl-mr lang-mr">मंत्र 1.3.10</span></span>
+  <span><span class="deva verse-first">येन च्छन्दसा स्तोष्यन्स्यात्तच्छन्द उपधावेद्येन स्तोमेन स्तोष्यमाणः स्यात्तं स्तोममुपधावेत्॥</span></span>
+</a>
+<a class="verse-link" href="verse-35.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.3.11</span><span class="bl-mr lang-mr">मंत्र 1.3.11</span></span>
+  <span><span class="deva verse-first">यां दिशमभिष्टोष्यन्स्यात्तां दिशमुपधावेत्॥</span></span>
+</a>
+<a class="verse-link" href="verse-36.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.3.12</span><span class="bl-mr lang-mr">मंत्र 1.3.12</span></span>
+  <span><span class="deva verse-first">आत्मानमन्तत उपसृत्य स्तुवीत कामं ध्यायन्नप्रमत्तोऽभ्याशो ह यदस्मै स कामः समृध्येत यत्कामः स्तुवीतेति यत्कामः स्तुवीतेति॥</span></span>
+</a><h3 class="catch"><span class="bl-en lang-en">Khaṇḍa 4</span><span class="bl-mr lang-mr">खण्ड 4</span></h3>
+<a class="verse-link" href="verse-37.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.4.1</span><span class="bl-mr lang-mr">मंत्र 1.4.1</span></span>
+  <span><span class="deva verse-first">ओमित्येतदक्षरमुद्गीथमुपासीतोमिति ह्युद्गायति तस्योपव्याख्यानम्॥</span></span>
+</a>
+<a class="verse-link" href="verse-38.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.4.2</span><span class="bl-mr lang-mr">मंत्र 1.4.2</span></span>
+  <span><span class="deva verse-first">देवा वै मृत्योर्बिभ्यतस्त्रयीं विद्यां प्राविशंस्ते छन्दोभिरच्छादयन्यदेभिरच्छादयंस्तच्छन्दसां छन्दस्त्वम्॥</span></span>
+</a>
+<a class="verse-link" href="verse-39.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.4.3</span><span class="bl-mr lang-mr">मंत्र 1.4.3</span></span>
+  <span><span class="deva verse-first">तानु तत्र मृत्युर्यथा मत्स्यमुदके परिपश्येदेवं पर्यपश्यदृचि साम्नि यजुषि। ते नु विदित्वोर्ध्वा ऋचः साम्नो यजुषः स्वरमेव प्राविशन्॥</span></span>
+</a>
+<a class="verse-link" href="verse-40.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.4.4</span><span class="bl-mr lang-mr">मंत्र 1.4.4</span></span>
+  <span><span class="deva verse-first">यदा वा ऋचमाप्नोत्योमित्येवातिस्वरत्येवं सामैवं यजुरेष उ स्वरो यदेतदक्षरमेतदमृतमभयं तत्प्रविश्य देवा अमृता अभया अभवन्॥</span></span>
+</a>
+<a class="verse-link" href="verse-41.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.4.5</span><span class="bl-mr lang-mr">मंत्र 1.4.5</span></span>
+  <span><span class="deva verse-first">स य एतदेवं विद्वानक्षरं प्रणौत्येतदेवाक्षरं स्वरममृतमभयं प्रविशति तत्प्रविश्य यदमृता देवास्तदमृतो भवति॥</span></span>
+</a><h3 class="catch"><span class="bl-en lang-en">Khaṇḍa 5</span><span class="bl-mr lang-mr">खण्ड 5</span></h3>
+<a class="verse-link" href="verse-42.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.5.1</span><span class="bl-mr lang-mr">मंत्र 1.5.1</span></span>
+  <span><span class="deva verse-first">अथ खलु य उद्गीथः स प्रणवो यः प्रणवः स उद्गीथ इत्यसौ वा आदित्य उद्गीथ एष प्रणव ओमिति ह्येष स्वरन्नेति॥</span></span>
+</a>
+<a class="verse-link" href="verse-43.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.5.2</span><span class="bl-mr lang-mr">मंत्र 1.5.2</span></span>
+  <span><span class="deva verse-first">एतमु एवाहमभ्यगासिषं तस्मान्मम त्वमेकोऽसीति ह कौषीतकिः पुत्रमुवाच रश्मींस्त्वं पर्यावर्तयाद्बहवो वै ते भविष्यन्तीत्यधिदैवतम्॥</span></span>
+</a>
+<a class="verse-link" href="verse-44.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.5.3</span><span class="bl-mr lang-mr">मंत्र 1.5.3</span></span>
+  <span><span class="deva verse-first">अथाध्यात्मं य एवायं मुख्यः प्राणस्तमुद्गीथमुपासीतोमिति ह्येष स्वरन्नेति॥</span></span>
+</a>
+<a class="verse-link" href="verse-45.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.5.4</span><span class="bl-mr lang-mr">मंत्र 1.5.4</span></span>
+  <span><span class="deva verse-first">एतमु एवाहमभ्यगासिषं तस्मान्मम त्वमेकोऽसीति ह कौषीतकिः पुत्रमुवाच प्राणांस्त्वं भूमानमभिगायताद्बहवो वै मे भविष्यन्तीति॥</span></span>
+</a>
+<a class="verse-link" href="verse-46.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.5.5</span><span class="bl-mr lang-mr">मंत्र 1.5.5</span></span>
+  <span><span class="deva verse-first">अथ खलु य उद्गीथः स प्रणवो यः प्रणवः स उद्गीथ इति होतृषदनाद्धैवापि दुरुद्गीतमनुसमाहरतीत्यनुसमाहरतीति॥</span></span>
+</a><h3 class="catch"><span class="bl-en lang-en">Khaṇḍa 6 — The Luminous Person in the Solar Orb</span><span class="bl-mr lang-mr">खण्ड 6 — सूर्यमंडलातील तेजस्वी पुरुष</span></h3>
+<a class="verse-link" href="verse-47.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.6.1</span><span class="bl-mr lang-mr">मंत्र 1.6.1</span></span>
+  <span><span class="deva verse-first">इयमेवर्गग्निः साम तदेतदेतस्यामृच्यध्यूढं साम तस्मादृच्यध्यूढं साम गीयत इयमेव साग्निरमस्तत्साम॥</span></span>
+</a>
+<a class="verse-link" href="verse-48.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.6.2</span><span class="bl-mr lang-mr">मंत्र 1.6.2</span></span>
+  <span><span class="deva verse-first">अन्तरिक्षमेवर्ग्वायुः साम तदेतदेतस्यामृच्यध्यूढं साम तस्मादृच्यध्यूढं साम गीयतेऽन्तरिक्षमेव सा वायुरमस्तत्साम॥</span></span>
+</a>
+<a class="verse-link" href="verse-49.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.6.3</span><span class="bl-mr lang-mr">मंत्र 1.6.3</span></span>
+  <span><span class="deva verse-first">द्यौरेवर्गादित्यः साम तदेतदेतस्यामृच्यध्यूढं साम तस्मादृच्यध्यूढं साम गीयते द्यौरेव सादित्योऽमस्तत्साम॥</span></span>
+</a>
+<a class="verse-link" href="verse-50.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.6.4</span><span class="bl-mr lang-mr">मंत्र 1.6.4</span></span>
+  <span><span class="deva verse-first">नक्षत्राण्येवऋक्चन्द्रमाः साम तदेतदेतस्यामृच्यध्यूढं साम तस्मादृच्यध्यूढं साम गीयते नक्षत्राण्येव सा चन्द्रमा अमस्तत्साम॥</span></span>
+</a>
+<a class="verse-link" href="verse-51.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.6.5</span><span class="bl-mr lang-mr">मंत्र 1.6.5</span></span>
+  <span><span class="deva verse-first">अथ यदेतदादित्यस्य शुक्लं भाः सैवर्गथ यन्नीलं परः कृष्णं तत्साम तदेतदेतस्यामृच्यध्यूढं साम तस्मादृच्यध्यूढं साम गीयते॥</span></span>
+</a>
+<a class="verse-link" href="verse-52.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.6.6</span><span class="bl-mr lang-mr">मंत्र 1.6.6</span></span>
+  <span><span class="deva verse-first">अथ यदेवैतदादित्यस्य शुक्लं भाः सैव साथ यन्नीलं परः कृष्णं तदमस्तत्सामाथ य एषोऽन्तरादित्ये हिरण्मयः पुरुषो दृश्यते हिरण्यश्मश्रुर्हिरण्यकेश आप्रणखात्सर्व एव सुवर्णः॥</span></span>
+</a>
+<a class="verse-link" href="verse-53.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.6.7</span><span class="bl-mr lang-mr">मंत्र 1.6.7</span></span>
+  <span><span class="deva verse-first">तस्य यथा कप्यासं पुण्डरीकमेवमक्षिणी तस्योदिति नाम स एष सर्वेभ्यः पाप्मभ्य उदित उदेति ह वै सर्वेभ्यः पाप्मभ्यो य एवं वेद॥</span></span>
+</a>
+<a class="verse-link" href="verse-54.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.6.8</span><span class="bl-mr lang-mr">मंत्र 1.6.8</span></span>
+  <span><span class="deva verse-first">तस्यर्क्च साम च गेष्णौ तस्मादुद्गीथस्तस्मात्त्वेवोद्गातैतस्य हि गाता स एष ये चामुष्मात्पराञ्चो लोकास्तेषां चेष्टे देवकामानां चेत्यधिदैवतम्॥</span></span>
+</a><h3 class="catch"><span class="bl-en lang-en">Khaṇḍa 7 — The Person in the Eye</span><span class="bl-mr lang-mr">खण्ड 7 — नेत्रातील पुरुष</span></h3>
+<a class="verse-link" href="verse-55.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.7.1</span><span class="bl-mr lang-mr">मंत्र 1.7.1</span></span>
+  <span><span class="deva verse-first">अथाध्यात्मं वागेवर्क्प्राणः साम तदेतदेतस्यामृच्यध्यूढं साम तस्मादृच्यध्यूढं साम गीयते। वागेव सा प्राणोऽमस्तत्साम॥</span></span>
+</a>
+<a class="verse-link" href="verse-56.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.7.2</span><span class="bl-mr lang-mr">मंत्र 1.7.2</span></span>
+  <span><span class="deva verse-first">चक्षुरेवर्गात्मा साम तदेतदेतस्यामृच्यध्यूढं साम तस्मादृच्यध्यूढं साम गीयते। चक्षुरेव सात्मामस्तत्साम॥</span></span>
+</a>
+<a class="verse-link" href="verse-57.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.7.3</span><span class="bl-mr lang-mr">मंत्र 1.7.3</span></span>
+  <span><span class="deva verse-first">श्रोत्रमेवर्ङ्मनः साम तदेतदेतस्यामृच्यध्यूढं साम तस्मादृच्यध्यूढं साम गीयते। श्रोत्रमेव सा मनोऽमस्तत्साम॥</span></span>
+</a>
+<a class="verse-link" href="verse-58.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.7.4</span><span class="bl-mr lang-mr">मंत्र 1.7.4</span></span>
+  <span><span class="deva verse-first">अथ यदेतदक्ष्णः शुक्लं भाः सैवर्गथ यम्नीलं परः कृष्णं तत्साम तदेतदेतस्यामृच्यध्यूढं साम तस्मादृच्यध्यूढं साम गीयते। अथ यदेवैतदक्ष्णः शुक्लं भाः सैव साथ यन्नीलं परः कृष्णं तदमस्तत्साम॥</span></span>
+</a>
+<a class="verse-link" href="verse-59.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.7.5</span><span class="bl-mr lang-mr">मंत्र 1.7.5</span></span>
+  <span><span class="deva verse-first">अथ य एषोऽन्तरक्षिणि पुरुषो दृश्यते सैवर्क्तत्साम तदुक्थं तद्यजुस्तद्ब्रह्म तस्यैतस्य तदेव रूपं यदमुष्य रूपं यावमुष्य गेष्णौ तौ गेष्णौ यन्नाम तन्नाम॥</span></span>
+</a>
+<a class="verse-link" href="verse-60.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.7.6</span><span class="bl-mr lang-mr">मंत्र 1.7.6</span></span>
+  <span><span class="deva verse-first">स एष ये चैतस्मादर्वाञ्चो लोकास्तेषां चेष्टे मनुष्यकामानां चेति तद्य इमे वीणायां गायन्त्येतं ते गायन्ति तस्मात्ते धनसनयः॥</span></span>
+</a>
+<a class="verse-link" href="verse-61.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.7.7</span><span class="bl-mr lang-mr">मंत्र 1.7.7</span></span>
+  <span><span class="deva verse-first">अथ य एतदेवं विद्वान्साम गायत्युभौ स गायति सोऽमुनैव स एष ये चामुष्मात्पराञ्चो लोकास्तांश्चाप्नोति देवकामांश्च॥</span></span>
+</a>
+<a class="verse-link" href="verse-62.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.7.8</span><span class="bl-mr lang-mr">मंत्र 1.7.8</span></span>
+  <span><span class="deva verse-first">अथानेनैव ये चैतस्मादर्वाञ्चो लोकास्तांश्चाप्नोति मनुष्यकामांश्च तस्मादु हैवंविदुद्गाता ब्रूयात्॥</span></span>
+</a>
+<a class="verse-link" href="verse-63.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.7.9</span><span class="bl-mr lang-mr">मंत्र 1.7.9</span></span>
+  <span><span class="deva verse-first">कं ते काममागायानीत्येष ह्येव कामागानस्येष्टे य एवं विद्वान्साम गायति साम गायति॥</span></span>
+</a><h3 class="catch"><span class="bl-en lang-en">Khaṇḍa 8</span><span class="bl-mr lang-mr">खण्ड 8</span></h3>
+<a class="verse-link" href="verse-64.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.8.1</span><span class="bl-mr lang-mr">मंत्र 1.8.1</span></span>
+  <span><span class="deva verse-first">त्रयो होद्गीथे कुशला बभूवुः शिलकः शालावत्यश्चैकितायनो दाल्भ्यः प्रवाहणो जैवलिरिति ते होचुरुद्गीथे वै कुशलाः स्मो हन्तोद्गीथे कथां वदाम इति॥</span></span>
+</a>
+<a class="verse-link" href="verse-65.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.8.2</span><span class="bl-mr lang-mr">मंत्र 1.8.2</span></span>
+  <span><span class="deva verse-first">तथेति ह समुपविविशुः स ह प्रवाहणो जैवलिरुवाच भगवन्तावग्रे वदतां ब्राह्मणयोर्वदतोर्वाचं श्रोष्यामीति॥</span></span>
+</a>
+<a class="verse-link" href="verse-66.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.8.3</span><span class="bl-mr lang-mr">मंत्र 1.8.3</span></span>
+  <span><span class="deva verse-first">स ह शिलकः शालावत्यश्चैकितायनं दाल्भ्यमुवाच हन्त त्वा पृच्छानीति पृच्छेति होवाच॥</span></span>
+</a>
+<a class="verse-link" href="verse-67.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.8.4</span><span class="bl-mr lang-mr">मंत्र 1.8.4</span></span>
+  <span><span class="deva verse-first">का साम्नो गतिरिति स्वर इति होवाच स्वरस्य का गतिरिति प्राण इति होवाच प्राणस्य का गतिरित्यन्नमिति होवाचान्नस्य का गतिरित्याप इति होवाच॥</span></span>
+</a>
+<a class="verse-link" href="verse-68.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.8.5</span><span class="bl-mr lang-mr">मंत्र 1.8.5</span></span>
+  <span><span class="deva verse-first">अपां का गतिरित्यसौ लोक इति होवाचामुष्य लोकस्य का गतिरिति न स्वर्गं लोकमति नयेदिति होवाच स्वर्गं वयं लोकं सामाभिसंस्थापयामः स्वर्गसंस्तावं हि सामेति॥</span></span>
+</a>
+<a class="verse-link" href="verse-69.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.8.6</span><span class="bl-mr lang-mr">मंत्र 1.8.6</span></span>
+  <span><span class="deva verse-first">तं ह शिलकः शालावत्यश्चैकितायनं दाल्भ्यमुवाचाप्रतिष्ठितं वै किल ते दाल्भ्य साम यस्त्वेतर्हि ब्रूयान्मूर्धा ते विपतिष्यतीति मूर्धा ते विपतेदिति॥</span></span>
+</a>
+<a class="verse-link" href="verse-70.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.8.7</span><span class="bl-mr lang-mr">मंत्र 1.8.7</span></span>
+  <span><span class="deva verse-first">हन्ताहमेतद्भगवत्तो वेदानीति विद्धीति होवाचामुष्य लोकस्य का गतिरित्ययं लोक इति होवाचास्य लोकस्य का गतिरिति न प्रतिष्ठां लोकमति नयेदिति होवाच प्रतिष्ठां वयं लोकं सामाभिसं स्थापयामः प्रतिष्ठासंस्तावं हि सामेति॥</span></span>
+</a>
+<a class="verse-link" href="verse-71.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.8.8</span><span class="bl-mr lang-mr">मंत्र 1.8.8</span></span>
+  <span><span class="deva verse-first">तं ह प्रवाहणो जैवलिरुवाचान्तवद्वै किल ते शालावत्य साम यस्त्वेतर्हि ब्रूयान्मूर्धा ते विपतिष्यतीति मूर्धा ते विपतेदिति हन्ताहमेतद्भगवत्तो वेदानीति विद्धीति होवाच॥</span></span>
+</a><h3 class="catch"><span class="bl-en lang-en">Khaṇḍa 9</span><span class="bl-mr lang-mr">खण्ड 9</span></h3>
+<a class="verse-link" href="verse-72.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.9.1</span><span class="bl-mr lang-mr">मंत्र 1.9.1</span></span>
+  <span><span class="deva verse-first">अस्य लोकस्य का गतिरित्याकाश इति होवाच सर्वाणि ह वा इमानि भूतान्याकाशादेव समुत्पद्यन्त आकाशं प्रत्यस्तं यन्त्याकाशो ह्येवैभ्यो ज्यायानाकाशः परायणम्॥</span></span>
+</a>
+<a class="verse-link" href="verse-73.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.9.2</span><span class="bl-mr lang-mr">मंत्र 1.9.2</span></span>
+  <span><span class="deva verse-first">स एष परोवरीयानुद्गीथः स एषोऽनन्तः परोवरीयो हास्य भवति परोवरीयसो ह लोकाञ्जयति य एतदेवं विद्वान्परोवरीयांसमुद्गीथमुपास्ते॥</span></span>
+</a>
+<a class="verse-link" href="verse-74.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.9.3</span><span class="bl-mr lang-mr">मंत्र 1.9.3</span></span>
+  <span><span class="deva verse-first">तं हैतमतिधन्वा शौनक उदरशाण्डिल्यायोक्त्वोवाच यावत्त एनं प्रजायामुद्गीथं वेदिष्यन्ते परोवरीयो हैभ्यस्तावदस्मिंल्लोके जीवनं भविष्यति॥</span></span>
+</a>
+<a class="verse-link" href="verse-75.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.9.4</span><span class="bl-mr lang-mr">मंत्र 1.9.4</span></span>
+  <span><span class="deva verse-first">तथामुष्मिंल्लोके लोक इति स य एतमेवं विद्वानुपास्ते परोवरीय एव हास्यास्मिंल्लोके जीवनं भवति तथामुष्मिंल्लोके लोक इति लोके लोक इति॥</span></span>
+</a><h3 class="catch"><span class="bl-en lang-en">Khaṇḍa 10</span><span class="bl-mr lang-mr">खण्ड 10</span></h3>
+<a class="verse-link" href="verse-76.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.10.1</span><span class="bl-mr lang-mr">मंत्र 1.10.1</span></span>
+  <span><span class="deva verse-first">मटचीहतेषु कुरुष्वाटिक्या सह जाययोषस्तिर्ह चाक्रायण इभ्यग्रामे प्रद्राणक उवास॥</span></span>
+</a>
+<a class="verse-link" href="verse-77.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.10.2</span><span class="bl-mr lang-mr">मंत्र 1.10.2</span></span>
+  <span><span class="deva verse-first">स हेभ्यं कुल्माषान्खादन्तं बिभिक्षे तं होवाच। नेतोऽन्ये विद्यन्ते यच्च ये म इम उपनिहिता इति॥</span></span>
+</a>
+<a class="verse-link" href="verse-78.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.10.3</span><span class="bl-mr lang-mr">मंत्र 1.10.3</span></span>
+  <span><span class="deva verse-first">एतेषां मे देहीति होवाच तानस्मै प्रददौ हन्तानुपानमित्युच्छिष्टं वै मे पीतं स्यादिति होवाच॥</span></span>
+</a>
+<a class="verse-link" href="verse-79.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.10.4</span><span class="bl-mr lang-mr">मंत्र 1.10.4</span></span>
+  <span><span class="deva verse-first">न स्विदेतेऽप्युच्छिष्टा इति न वा अजीविष्यमिमानखादन्निति होवाच कामो म उदपानमिति॥</span></span>
+</a>
+<a class="verse-link" href="verse-80.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.10.5</span><span class="bl-mr lang-mr">मंत्र 1.10.5</span></span>
+  <span><span class="deva verse-first">स ह खादित्वातिशेषाञ्जायाया आजहार साग्र एव सुभिक्षा बभूव तान्प्रतिगृह्य निदधौ॥</span></span>
+</a>
+<a class="verse-link" href="verse-81.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.10.6</span><span class="bl-mr lang-mr">मंत्र 1.10.6</span></span>
+  <span><span class="deva verse-first">स ह प्रातः सञ्जिहान उवाच यद्बतान्नस्य लभेमहि लभेमहि धनमात्रां राजासौ यक्ष्यते स मा सर्वैरार्त्विज्यैर्वृणीतेति॥</span></span>
+</a>
+<a class="verse-link" href="verse-82.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.10.7</span><span class="bl-mr lang-mr">मंत्र 1.10.7</span></span>
+  <span><span class="deva verse-first">तं जायोवाच हन्त पत इम एव कुल्माषा इति तान्खादित्वामुं यज्ञं विततमेयाय॥</span></span>
+</a>
+<a class="verse-link" href="verse-83.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.10.8</span><span class="bl-mr lang-mr">मंत्र 1.10.8</span></span>
+  <span><span class="deva verse-first">तत्रोद्गातॄनास्तावे स्तोष्यमाणान् उपोपविवेश स ह प्रस्तोतारमुवाच॥</span></span>
+</a>
+<a class="verse-link" href="verse-84.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.10.9</span><span class="bl-mr lang-mr">मंत्र 1.10.9</span></span>
+  <span><span class="deva verse-first">प्रस्तोतर्या देवता प्रस्तावमन्वायत्ता तां चेदविद्वान्प्रस्तोष्यसि मूर्धा ते विपतिष्यतीति॥</span></span>
+</a>
+<a class="verse-link" href="verse-85.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.10.10</span><span class="bl-mr lang-mr">मंत्र 1.10.10</span></span>
+  <span><span class="deva verse-first">एवमेवोद्गातारमुवाचोद्गातर्या देवतोद्गीथमन्वायत्ता तां चेदविद्वानुद्गास्यसि मूर्धा ते विपतिष्यतीति॥</span></span>
+</a>
+<a class="verse-link" href="verse-86.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.10.11</span><span class="bl-mr lang-mr">मंत्र 1.10.11</span></span>
+  <span><span class="deva verse-first">एवमेव प्रतिहर्तारमुवाच प्रतिहर्तर्या देवता प्रतिहारमन्वायत्ता तां चेदविद्वान्प्रतिहरिष्यसि मूर्धा ते विपतिष्यतीति ते ह समारतास्तूष्णीमासाञ्चक्रिरे॥</span></span>
+</a><h3 class="catch"><span class="bl-en lang-en">Khaṇḍa 11</span><span class="bl-mr lang-mr">खण्ड 11</span></h3>
+<a class="verse-link" href="verse-87.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.11.1</span><span class="bl-mr lang-mr">मंत्र 1.11.1</span></span>
+  <span><span class="deva verse-first">अथ हैनं यजमान उवाच भगवन्तं वा अहं विविदिषाणीत्युषस्तिरस्मि चाक्रायण इति होवाच॥</span></span>
+</a>
+<a class="verse-link" href="verse-88.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.11.2</span><span class="bl-mr lang-mr">मंत्र 1.11.2</span></span>
+  <span><span class="deva verse-first">स होवाच भगवन्तं वा अहमेभिः सर्वैरार्त्विज्यैः पर्यैषिषं भगवतो वा अहमवित्त्यान्यानवृषि॥</span></span>
+</a>
+<a class="verse-link" href="verse-89.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.11.3</span><span class="bl-mr lang-mr">मंत्र 1.11.3</span></span>
+  <span><span class="deva verse-first">भगवांस्त्वेव मे सर्वैरार्त्विज्यैरिति तथेत्यथ तर्ह्येत एव समतिसृष्टाः स्तुवतां यावत्त्वेभ्यो धनं दद्यास्तावन्मम दद्या इति तथेति ह यजमान उवाच॥</span></span>
+</a>
+<a class="verse-link" href="verse-90.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.11.4</span><span class="bl-mr lang-mr">मंत्र 1.11.4</span></span>
+  <span><span class="deva verse-first">अथ हैनं प्रस्तोतोपससाद प्रस्तोतर्या देवता प्रस्तावमन्वायत्ता तां चेदविद्वान्प्रस्तोष्यसि मूर्धा ते विपतिष्यतीति मा भगवानवोचत्कतमा सा देवतेति॥</span></span>
+</a>
+<a class="verse-link" href="verse-91.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.11.5</span><span class="bl-mr lang-mr">मंत्र 1.11.5</span></span>
+  <span><span class="deva verse-first">प्राण इति होवाच सर्वाणि ह वा इमानि भूतानि प्राणमेवाभिसंविशन्तिप्राणमभ्युज्जिहते सैषा देवता प्रस्तावमन्वायत्ता तां चेदविद्वान्प्रास्तोष्यो मूर्धा ते व्यपतिष्यत्तथोक्तस्य मयेति॥</span></span>
+</a>
+<a class="verse-link" href="verse-92.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.11.6</span><span class="bl-mr lang-mr">मंत्र 1.11.6</span></span>
+  <span><span class="deva verse-first">अथ हैनमुद्गातोपससादोद्गातर्या देवतोद्गीथमन्वायत्ता तां चेदविद्वानुद्गास्यसि मूर्धा ते विपतिष्यतीति मा भगवानवोचत्कतमा सा देवतेति॥</span></span>
+</a>
+<a class="verse-link" href="verse-93.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.11.7</span><span class="bl-mr lang-mr">मंत्र 1.11.7</span></span>
+  <span><span class="deva verse-first">आदित्य इति होवाच सर्वाणि ह वा इमानि भूतान्यादित्यमुच्चैः सन्तं गायन्ति सैषा देवतोद्गीथमन्वायत्ता तां चेतविद्वानुदगास्यो मूर्धा ते व्यपतिष्यत्तथोक्तस्य मयेति॥</span></span>
+</a>
+<a class="verse-link" href="verse-94.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.11.8</span><span class="bl-mr lang-mr">मंत्र 1.11.8</span></span>
+  <span><span class="deva verse-first">अथ हैनं प्रतिहर्तोपससाद प्रतिहर्तर्या देवता प्रतिहारमन्वायत्ता तां चेदविद्वान्प्रतिहरिष्यसि मूर्धा ते विपतिष्यतीति मा भगवानवोचत्कतमा सा देवतेति॥</span></span>
+</a>
+<a class="verse-link" href="verse-95.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.11.9</span><span class="bl-mr lang-mr">मंत्र 1.11.9</span></span>
+  <span><span class="deva verse-first">अन्नमिति होवाच सर्वाणि ह वा इमानि भूतान्यन्नमेव प्रतिहरमाणानि जीवन्ति सैषा देवता प्रतिहारमन्वायत्ता तां चेदविद्वान्प्रत्यहरिष्यो मूर्धा ते व्यपतिष्यत्तथोक्तस्य मयेति तथोक्तस्य मयेति॥</span></span>
+</a><h3 class="catch"><span class="bl-en lang-en">Khaṇḍa 12</span><span class="bl-mr lang-mr">खण्ड 12</span></h3>
+<a class="verse-link" href="verse-96.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.12.1</span><span class="bl-mr lang-mr">मंत्र 1.12.1</span></span>
+  <span><span class="deva verse-first">अथातः शौव उद्गीथस्तद्ध बको दाल्भ्यो ग्लावो वा मैत्रेयः स्वाध्यायमुद्वव्राज॥</span></span>
+</a>
+<a class="verse-link" href="verse-97.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.12.2</span><span class="bl-mr lang-mr">मंत्र 1.12.2</span></span>
+  <span><span class="deva verse-first">तस्मै श्वा श्वेतः प्रादुर्बभूव तमन्ये श्वान उपसमेत्योचुरन्नं नो भगवानागायत्वशनायाम वा इति॥</span></span>
+</a>
+<a class="verse-link" href="verse-98.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.12.3</span><span class="bl-mr lang-mr">मंत्र 1.12.3</span></span>
+  <span><span class="deva verse-first">तान्होवाचेहैव मा प्रातरुपसमीयातेति तद्ध बको दाल्भ्यो ग्लावो वा मैत्रेयः प्रतिपालयाञ्चकार॥</span></span>
+</a>
+<a class="verse-link" href="verse-99.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.12.4</span><span class="bl-mr lang-mr">मंत्र 1.12.4</span></span>
+  <span><span class="deva verse-first">ते ह यथैवेदं बहिष्पवमानेन स्तोष्यमाणाः संरब्धाः सर्पन्तीत्येवमाससृपुस्ते ह समुपविश्य हिञ्चक्रुः॥</span></span>
+</a>
+<a class="verse-link" href="verse-100.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.12.5</span><span class="bl-mr lang-mr">मंत्र 1.12.5</span></span>
+  <span><span class="deva verse-first">ओ३म् अदा३म् ओं३ पिबा३म् ओं३ देवो वरुणः प्रजापतिः सविता२न्नम् अहा२हरद् अन्नपते३ऽन्नम् इहा२हरा२हरो३म् इति॥</span></span>
+</a><h3 class="catch"><span class="bl-en lang-en">Khaṇḍa 13</span><span class="bl-mr lang-mr">खण्ड 13</span></h3>
+<a class="verse-link" href="verse-101.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.13.1</span><span class="bl-mr lang-mr">मंत्र 1.13.1</span></span>
+  <span><span class="deva verse-first">अयं वाव लोको हाउकारो वायुर्हाइकारश्चन्द्रमा अथकारः। आत्मेहकारोऽग्निरीकारः॥</span></span>
+</a>
+<a class="verse-link" href="verse-102.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.13.2</span><span class="bl-mr lang-mr">मंत्र 1.13.2</span></span>
+  <span><span class="deva verse-first">आदित्य ऊकारो निहव एकारो विश्वेदेवा औहोयिकारः प्रजापतिर्हिंकारः प्राणः स्वरोऽन्नं या वाग्विराट्॥</span></span>
+</a>
+<a class="verse-link" href="verse-103.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.13.3</span><span class="bl-mr lang-mr">मंत्र 1.13.3</span></span>
+  <span><span class="deva verse-first">अनिरुक्तस्त्रयोदशः स्तोभः सञ्चरो हुंकारः॥</span></span>
+</a>
+<a class="verse-link" href="verse-104.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.13.4</span><span class="bl-mr lang-mr">मंत्र 1.13.4</span></span>
+  <span><span class="deva verse-first">दुग्धेऽस्मै वाग्दोहं यो वाचो दोहोऽन्नवानन्नादो भवति य एतामेवं साम्नामुपनिषदं वेदोपनिषदं वेदेति॥</span></span>
+</a>
+<div class="pagenav"><a href="../index.html"><div class="lbl"><span class="bl-en lang-en">← Back</span><span class="bl-mr lang-mr">← मागे</span></div><div>Chāndogya library</div></a><a class="next" href="../adhyaya-02/index.html"><div class="lbl">Next chapter &rarr;</div><div>Chapter 2 — The Whole Sāman: Fivefold and Sevenfold Worship</div></a></div>
+
+<div class="jayjay end deva">॥ ॐ आप्यायन्तु ममाङ्गानि ॥</div>
+<div class="footer"><span class="bl-en lang-en">Chāndogya Upaniṣad Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">छान्दोग्य उपनिषद अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'chandogya-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+<script>(function(){document.querySelectorAll('form.goto').forEach(function(f){f.addEventListener('submit',function(e){e.preventDefault();
+var k=parseInt(f.k.value,10),m=parseInt(f.getAttribute('data-max'),10);
+if(!k||k<1||k>m){f.k.setCustomValidity('1–'+m);f.k.reportValidity();return;}f.k.setCustomValidity('');
+location.href=f.getAttribute('data-pat').replace('{k}',k);});});})();</script>
+</body>
+</html>

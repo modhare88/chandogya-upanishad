@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chapter 8 — The Heart-Lotus and the Doctrine of Prajāpati — Chāndogya Upaniṣad</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+.pair-mr{display:block;margin-top:.45rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+.bhashya{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 1rem}
+.bhashya .bhashya-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;
+  color:var(--muted);margin-bottom:.5rem}
+.bhashya .deva{font-size:1.08rem;line-height:2}
+.chandas{font-size:.9rem;color:var(--muted)}
+table.facts,table.tbl{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.98rem}
+table.facts th,table.facts td,table.tbl th,table.tbl td{border:1px solid var(--border);
+  padding:.55rem .8rem;text-align:left;vertical-align:top;background:var(--card)}
+table.facts th{width:11rem;color:var(--accent);background:var(--accent-soft);font-weight:bold}
+table.tbl th{color:var(--accent);background:var(--accent-soft)}
+.about-card{display:block;background:#f7f1e3;border:1px solid var(--gold);border-radius:12px;
+  padding:1.2rem 1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink)}
+.about-card:hover{border-color:var(--accent)}
+.about-card h3{margin:0 0 .3rem;color:var(--accent);font-size:1.25rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/.glance{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:.9rem 1.1rem;margin:1rem 0}
+.glance h3{margin:.1rem 0 .4rem;font-size:1.05rem;color:var(--accent)}.glance ul{margin:.2rem 0 0;padding-left:1.2rem}.glance li{margin:.25rem 0}.glance a{color:var(--accent)}
+body[data-lang="both"] .crumb .bl-mr,body[data-lang="both"] .here .bl-mr,body[data-lang="both"] th .bl-mr,body[data-lang="both"] h2 .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .crumb .bl-mr::before,body[data-lang="both"] .here .bl-mr::before,body[data-lang="both"] th .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] h2 .bl-mr::before{content:" / ";opacity:.6}/*IDX-CSS*/
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../index.html"><span>&#x0950;</span> Chāndogya Upaniṣad Study</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ ॐ आप्यायन्तु ममाङ्गानि ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Chāndogya</span><span class="bl-mr lang-mr">छान्दोग्य</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Chapter 8 — The Heart-Lotus and the Doctrine of Prajāpati</span><span class="bl-mr lang-mr">अध्याय 8 — हृदयकमल आणि प्रजापतीचा उपदेश</span></span>
+</div>
+<h1><span class="bl-en lang-en">Chapter 8 — The Heart-Lotus and the Doctrine of Prajāpati</span><span class="bl-mr lang-mr">अध्याय 8 — हृदयकमल आणि प्रजापतीचा उपदेश</span></h1>
+<div class="deva" style="font-size:1.4rem;color:var(--muted)">अष्टमोऽध्यायः</div>
+<p class="meta">In the small space within the heart&#x27;s lotus lie both worlds and every true desire; and Prajāpati teaches Indra, stage by stage, from the reflection in the water to the incorporeal Self · Units 8.1.1–8.15.1 &middot; 15 khaṇḍas &middot; 62 mantras</p>
+<div class="lang-en"><div class="trans-label">English</div><p>The last chapter joins two teachings. The first is the dahara-vidyā (8.1–6): in this body, the city of Brahman, stands a small lotus, and in it a small space — yet that space is as vast as the space outside, holding heaven and earth and all one has or has not, and it does not decay with the body. Who finds the Self and the true desires hidden there moves in freedom through all worlds, loved things rising at his wish. Yet those desires lie covered by falsehood, like gold hidden in the earth; the Self is a dam (setu) no sorrow can cross, and the way to it is brahmacarya — sacrifice, fasting and the sage&#x27;s silence are its other names. At death the knower departs by the artery that rises to the crown of the head. Then Prajāpati&#x27;s teaching (8.7–15): &#x27;The Self, free from sin, old age, death and sorrow, is to be sought and known.&#x27; Indra and Virocana are shown their adorned reflection in a bowl of water: Virocana carries this body-doctrine home to the demons, satisfied; Indra sees the flaw and returns again and again — the dream self, which can be struck and weep, will not do; nor will the self of dreamless sleep, which knows nothing at all. At last: the body is mortal, but it is the abode of the immortal, incorporeal Self, which rises to the highest light. The Upaniṣad closes with the lineage from Brahmā through Prajāpati and Manu to mankind, and the promise: he does not return.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>शेवटचा अध्याय दोन शिकवणी जोडतो. पहिली म्हणजे दहरविद्या (8.1–6): या शरीरात, ब्रह्माच्या नगरात, एक छोटे कमळ आहे, आणि त्यात एक छोटे आकाश — तरी ते आकाश बाहेरील आकाशाइतकेच विशाल आहे, त्यात स्वर्ग व पृथ्वी आणि जे आपल्याकडे आहे व जे नाही ते सर्व सामावलेले आहे, आणि शरीरासोबत ते क्षीण होत नाही. ज्याला तिथे लपलेला आत्मा व खऱ्या कामना सापडतात तो सर्व लोकांत स्वातंत्र्याने फिरतो, प्रिय गोष्टी त्याच्या इच्छेने उगवतात. तरी त्या कामना असत्याने झाकलेल्या असतात, जसे जमिनीत लपवलेले सोने; आत्मा हा एक सेतू (धरण) आहे ज्याला दुःख पार करू शकत नाही, आणि त्याच्याकडे जाणारा मार्ग म्हणजे ब्रह्मचर्य — यज्ञ, उपवास आणि मुनीचे मौन ही त्याची इतर नावे. मृत्यूच्या वेळी ज्ञाता मस्तकाच्या शिखराकडे चढणाऱ्या धमनीने निघून जातो. मग प्रजापतीची शिकवण (8.7–15): &#x27;पाप, वार्धक्य, मृत्यू व शोक यांपासून मुक्त असलेला आत्मा शोधायला व जाणायला हवा.&#x27; इंद्र व विरोचन यांना पाण्याच्या भांड्यात त्यांचे सजवलेले प्रतिबिंब दाखवले जाते: विरोचन हा देहसिद्धांत समाधानाने असुरांकडे घरी घेऊन जातो; इंद्राला दोष दिसतो आणि तो पुन्हा पुन्हा परततो — ज्याला आघात करता येतो व जो रडतो असा स्वप्नातील आत्मा चालणार नाही; ज्याला काहीच कळत नाही असा गाढ झोपेतील आत्माही नाही. शेवटी: शरीर मर्त्य आहे, पण ते अमृत, अशरीरी आत्म्याचे निवासस्थान आहे, जो सर्वोच्च प्रकाशापर्यंत चढतो. उपनिषद ब्रह्मापासून प्रजापती व मनूमार्गे मानवजातीपर्यंतच्या परंपरेने, आणि &#x27;तो परत येत नाही&#x27; या आश्वासनाने संपते.</p></div>
+<ul class="themes lang-en"><li>&#x27;In the city of Brahman there is a small lotus, and in it a small space: what is within it is to be sought, that is to be known&#x27; (8.1.1)</li><li>&#x27;The space within the heart is as vast as the space outside — heaven and earth are both contained in it&#x27; (8.1.3)</li><li>True desires covered by falsehood, like gold hidden in the earth over which men walk unknowing (8.3.2)</li><li>The reflection in the water-bowl taken for the Self — &#x27;the doctrine of the demons&#x27; (8.7.1–8.8.4)</li><li>Indra&#x27;s returns: the adorned self, the dream self, the self in dreamless sleep — each found wanting (8.9.1–8.11.2)</li><li>&#x27;This body is mortal, seized by death; it is the abode of the immortal, incorporeal Self&#x27; (8.12.1)</li><li>Brahmā taught Prajāpati, Prajāpati taught Manu, Manu mankind — &#x27;he does not return, he does not return&#x27; (8.15.1)</li></ul><ul class="themes lang-mr"><li>&#x27;ब्रह्माच्या नगरात एक छोटे कमळ आहे, आणि त्यात एक छोटे आकाश: त्यात जे आहे ते शोधायला हवे, तेच जाणायला हवे&#x27; (8.1.1)</li><li>&#x27;हृदयातील आकाश बाहेरील आकाशाइतकेच विशाल आहे — स्वर्ग व पृथ्वी दोन्ही त्यात सामावलेली आहेत&#x27; (8.1.3)</li><li>असत्याने झाकलेल्या खऱ्या कामना, जसे जमिनीत लपवलेले सोने ज्यावरून माणसे न जाणता चालतात (8.3.2)</li><li>पाण्याच्या भांड्यातील प्रतिबिंब आत्मा मानले गेले — &#x27;असुरांचा सिद्धांत&#x27; (8.7.1–8.8.4)</li><li>इंद्राचे परतणे: सजवलेला आत्मा, स्वप्नातील आत्मा, गाढ झोपेतील आत्मा — प्रत्येक अपुरा ठरला (8.9.1–8.11.2)</li><li>&#x27;हे शरीर मर्त्य आहे, मृत्यूने ग्रासलेले; ते अमृत, अशरीरी आत्म्याचे निवासस्थान आहे&#x27; (8.12.1)</li><li>ब्रह्माने प्रजापतीला शिकवले, प्रजापतीने मनूला, मनूने मानवजातीला — &#x27;तो परत येत नाही, तो परत येत नाही&#x27; (8.15.1)</li></ul>
+<form class="goto" data-pat="verse-{k}.html" data-max="629"><span><span class="bl-en lang-en">Go to</span><span class="bl-mr lang-mr">येथे जा</span>:</span><label><span class="bl-en lang-en">mantra</span><span class="bl-mr lang-mr">मंत्र</span> <input name="k" type="number" min="1" max="629" required></label><button type="submit"><span class="bl-en lang-en">Go</span><span class="bl-mr lang-mr">जा</span></button></form>
+<h2><span class="bl-en lang-en">Mantras</span><span class="bl-mr lang-mr">मंत्र</span></h2>
+<h3 class="catch"><span class="bl-en lang-en">Khaṇḍa 1</span><span class="bl-mr lang-mr">खण्ड 1</span></h3>
+<a class="verse-link" href="verse-568.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 8.1.1</span><span class="bl-mr lang-mr">मंत्र 8.1.1</span></span>
+  <span><span class="deva verse-first">अथ यदिदमस्मिन्ब्रह्मपुरे दहरं पुण्डरीकं वेश्म दहरोऽस्मिन्नन्तराकाशस्तस्मिन्यदन्तस्तदन्वेष्टव्यं तद्वाव विजिज्ञासितव्यमिति</span></span>
+</a>
+<a class="verse-link" href="verse-569.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 8.1.2</span><span class="bl-mr lang-mr">मंत्र 8.1.2</span></span>
+  <span><span class="deva verse-first">तं चेद्ब्रूयुर्यदिदमस्मिन्ब्रह्मपुरे दहरं पुण्डरीकं वेश्म दहरोऽस्मिन्नन्तराकाशः किं तदत्र विद्यते यदन्वेष्टव्यं यद्वाव विजिज्ञासितव्यमिति स ब्रूयात्</span></span>
+</a>
+<a class="verse-link" href="verse-570.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 8.1.3</span><span class="bl-mr lang-mr">मंत्र 8.1.3</span></span>
+  <span><span class="deva verse-first">यावान्वा अयमाकाशस्तावानेषोऽन्तर्हृदय आकाशः।</span></span>
+</a>
+<a class="verse-link" href="verse-571.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 8.1.4</span><span class="bl-mr lang-mr">मंत्र 8.1.4</span></span>
+  <span><span class="deva verse-first">तं चेद्ब्रूयुरस्मिंश्चेदिदं ब्रह्मपुरे सर्वं समाहितं सर्वाणि च भूतानि सर्वे च कामा यदैतज्जरा वाप्नोति प्रध्वंसते वा किं ततोऽतिशिष्यत इति</span></span>
+</a>
+<a class="verse-link" href="verse-572.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 8.1.5</span><span class="bl-mr lang-mr">मंत्र 8.1.5</span></span>
+  <span><span class="deva verse-first">स ब्रूयात्।</span></span>
+</a>
+<a class="verse-link" href="verse-573.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 8.1.6</span><span class="bl-mr lang-mr">मंत्र 8.1.6</span></span>
+  <span><span class="deva verse-first">तद्यथेह कर्मजितो लोकः क्षीयत एवमेवामुत्र पुण्यजितो लोकः क्षीयते तद्य इहात्मानमननुविद्य व्रजन्त्येतांश्च सत्यान्कामांस्तेषां सर्वेषु लोकेष्वकामचारो भवत्यथ य इहात्मानमनुविद्य व्रजन्त्येतांश्च सत्यान्कामांस्तेषां सर्वेषु लोकेषु कामचारो भवति</span></span>
+</a><h3 class="catch"><span class="bl-en lang-en">Khaṇḍa 2 — The Fulfilment of Desires through Self-Knowledge</span><span class="bl-mr lang-mr">खण्ड 2 — आत्मज्ञानाने कामनापूर्ती</span></h3>
+<a class="verse-link" href="verse-574.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 8.2.1</span><span class="bl-mr lang-mr">मंत्र 8.2.1</span></span>
+  <span><span class="deva verse-first">स यदि पितृलोककामो भवति सङ्कल्पादेवास्य पितरः समुत्तिष्ठन्ति तेन पितृलोकेन सम्पन्नो महीयते</span></span>
+</a>
+<a class="verse-link" href="verse-575.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 8.2.2</span><span class="bl-mr lang-mr">मंत्र 8.2.2</span></span>
+  <span><span class="deva verse-first">अथ यदि मातृलोककामो भवति सङ्कल्पादेवास्य मातरः समुत्तिष्ठन्ति तेन मातृलोकेन सम्पन्नो महीयते</span></span>
+</a>
+<a class="verse-link" href="verse-576.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 8.2.3</span><span class="bl-mr lang-mr">मंत्र 8.2.3</span></span>
+  <span><span class="deva verse-first">अथ यदि भ्रातृलोककामो भवति सङ्कल्पादेवास्य भ्रातरः समुत्तिष्ठन्ति तेन भ्रातृलोकेन सम्पन्नो महीयते</span></span>
+</a>
+<a class="verse-link" href="verse-577.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 8.2.4</span><span class="bl-mr lang-mr">मंत्र 8.2.4</span></span>
+  <span><span class="deva verse-first">अथ यदि स्वसृलोककामो भवति सङ्कल्पादेवास्य स्वसारः समुत्तिष्ठन्ति तेन स्वसृलोकेन सम्पन्नो महीयते</span></span>
+</a>
+<a class="verse-link" href="verse-578.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 8.2.5</span><span class="bl-mr lang-mr">मंत्र 8.2.5</span></span>
+  <span><span class="deva verse-first">अथ यदि सखिलोककामो भवति सङ्कल्पादेवास्य सखायः समुत्तिष्ठन्ति तेन सखिलोकेन सम्पन्नो महीयते</span></span>
+</a>
+<a class="verse-link" href="verse-579.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 8.2.6</span><span class="bl-mr lang-mr">मंत्र 8.2.6</span></span>
+  <span><span class="deva verse-first">अथ यदि गन्धमाल्यलोककामो भवति सङ्कल्पादेवास्य गन्धमाल्ये समुत्तिष्ठतस्तेन गन्धमाल्यलोकेन सम्पन्नो महीयते</span></span>
+</a>
+<a class="verse-link" href="verse-580.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 8.2.7</span><span class="bl-mr lang-mr">मंत्र 8.2.7</span></span>
+  <span><span class="deva verse-first">अथ यद्यन्नपानलोककामो भवति सङ्कल्पादेवास्यान्नपाने समुत्तिष्ठतस्तेनान्नपानलोकेन सम्पन्नो महीयते</span></span>
+</a>
+<a class="verse-link" href="verse-581.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 8.2.8</span><span class="bl-mr lang-mr">मंत्र 8.2.8</span></span>
+  <span><span class="deva verse-first">अथ यदि गीतवादित्रलोककामो भवति सङ्कल्पादेवास्य गीतवादित्रे समुत्तिष्ठतस्तेन गीतवादित्रलोकेन सम्पन्नो महीयते</span></span>
+</a>
+<a class="verse-link" href="verse-582.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 8.2.9</span><span class="bl-mr lang-mr">मंत्र 8.2.9</span></span>
+  <span><span class="deva verse-first">अथ यदि स्त्रीलोककामो भवति सङ्कल्पादेवास्य स्त्रियः समुत्तिष्ठन्ति तेन स्त्रीलोकेन सम्पन्नो महीयते</span></span>
+</a>
+<a class="verse-link" href="verse-583.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 8.2.10</span><span class="bl-mr lang-mr">मंत्र 8.2.10</span></span>
+  <span><span class="deva verse-first">यं यमन्तमभिकामो भवति यं कामं कामयते सोऽस्य सङ्कल्पादेव समुत्तिष्ठति तेन सम्पन्नो महीयते</span></span>
+</a><h3 class="catch"><span class="bl-en lang-en">Khaṇḍa 3</span><span class="bl-mr lang-mr">खण्ड 3</span></h3>
+<a class="verse-link" href="verse-584.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 8.3.1</span><span class="bl-mr lang-mr">मंत्र 8.3.1</span></span>
+  <span><span class="deva verse-first">त इमे सत्याः कामा अनृतापिधानास्तेषां सत्यानां सतामनृतमपिधानं यो यो ह्यस्येतः प्रैति न तमिह दर्शनाय लभते</span></span>
+</a>
+<a class="verse-link" href="verse-585.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 8.3.2</span><span class="bl-mr lang-mr">मंत्र 8.3.2</span></span>
+  <span><span class="deva verse-first">अथ ये चास्येह जीवा ये च प्रेता यच्चान्यदिच्छन्न लभते सर्वं तदत्र गत्वा विन्दतेऽत्र ह्यस्यैते सत्याः कामा अनृतापिधानास्तद्यथापि हिरण्यनिधिं निहितमक्षेत्रज्ञा उपर्युपरि संचरन्तो न विन्देयुरेवमेवेमाः सर्वाः प्रजा अहरहर्गच्छन्त्य एतं ब्रह्मलोकं न विन्दन्त्यनृतेन हि प्रत्यूढाः</span></span>
+</a>
+<a class="verse-link" href="verse-586.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 8.3.3</span><span class="bl-mr lang-mr">मंत्र 8.3.3</span></span>
+  <span><span class="deva verse-first">स वा एष आत्मा हृदि तस्यैतदेव निरुक्तं हृद्ययमिति तस्माद्धृदयमहरहर्वा एवंवित्स्वर्गं लोकमेति</span></span>
+</a>
+<a class="verse-link" href="verse-587.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 8.3.4</span><span class="bl-mr lang-mr">मंत्र 8.3.4</span></span>
+  <span><span class="deva verse-first">अथ य एष सम्प्रसादोऽस्माच्छरीरात्समुत्थाय परं ज्योतिरुपसम्पद्य स्वेन रूपेणाभिनिष्पद्यत एष आत्मेति होवाचैतदमृतमभयमेतद्ब्रह्मेति तस्य ह वा एतस्य ब्रह्मणो नाम सत्यमिति</span></span>
+</a>
+<a class="verse-link" href="verse-588.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 8.3.5</span><span class="bl-mr lang-mr">मंत्र 8.3.5</span></span>
+  <span><span class="deva verse-first">तानि ह वा एतानि त्रीण्यक्षराणि सतीयमिति तद्यत्सत्तदमृतमथ यत्ति तन्मर्त्यमथ यद्यं तेनोभे यच्छति यदनेनोभे यच्छति तस्माद्यमहरहर्वा एवंवित्स्वर्गं लोकमेति</span></span>
+</a><h3 class="catch"><span class="bl-en lang-en">Khaṇḍa 4</span><span class="bl-mr lang-mr">खण्ड 4</span></h3>
+<a class="verse-link" href="verse-589.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 8.4.1</span><span class="bl-mr lang-mr">मंत्र 8.4.1</span></span>
+  <span><span class="deva verse-first">अथ य आत्मा स सेतुर्विधृतिरेषां लोकानामसंभेदाय नैतं सेतुमहोरात्रे तरतो न जरा न मृत्युर्न शोको न सुकृतं न दुष्कृतं सर्वे पाप्मानोऽतो निवर्तन्तेऽपहतपाप्मा ह्येष ब्रह्मलोकः</span></span>
+</a>
+<a class="verse-link" href="verse-590.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 8.4.2</span><span class="bl-mr lang-mr">मंत्र 8.4.2</span></span>
+  <span><span class="deva verse-first">तस्माद्वा एतं सेतुं तीर्त्वान्धः सन्ननन्धो भवति विद्धः सन्नविद्धो भवत्युपतापी सन्ननुपतापी भवति तस्माद्वा एतं सेतुं तीर्त्वापि नक्तमहरेवाभिनिष्पद्यते सकृद्विभातो ह्येवैष ब्रह्मलोकः</span></span>
+</a>
+<a class="verse-link" href="verse-591.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 8.4.3</span><span class="bl-mr lang-mr">मंत्र 8.4.3</span></span>
+  <span><span class="deva verse-first">तद्य एवैतं ब्रह्मलोकं ब्रह्मचर्येणानुविन्दन्ति तेषामेवैष ब्रह्मलोकस्तेषां सर्वेषु लोकेषु कामचारो भवति</span></span>
+</a><h3 class="catch"><span class="bl-en lang-en">Khaṇḍa 5 — Continence</span><span class="bl-mr lang-mr">खण्ड 5 — ब्रह्मचर्य</span></h3>
+<a class="verse-link" href="verse-592.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 8.5.1</span><span class="bl-mr lang-mr">मंत्र 8.5.1</span></span>
+  <span><span class="deva verse-first">अथ यद्यज्ञ इत्याचक्षते ब्रह्मचर्यमेव तद्ब्रह्मचर्येण ह्येव यो ज्ञाता तं विन्दतेऽथ यदिष्टमित्याचक्षते ब्रह्मचर्यमेव तद्ब्रह्मचर्येण ह्येवेष्ट्वात्मानमनुविन्दते</span></span>
+</a>
+<a class="verse-link" href="verse-593.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 8.5.2</span><span class="bl-mr lang-mr">मंत्र 8.5.2</span></span>
+  <span><span class="deva verse-first">अथ यत्सत्त्रायणमित्याचक्षते ब्रह्मचर्यमेव तद्ब्रह्मचर्येण ह्येव सत आत्मनस्त्राणं विन्दतेऽथ यन्मौनमित्याचक्षते ब्रह्मचर्यमेव तद्ब्रह्मचर्येण ह्येवात्मानमनुविद्य मनुते</span></span>
+</a>
+<a class="verse-link" href="verse-594.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 8.5.3</span><span class="bl-mr lang-mr">मंत्र 8.5.3</span></span>
+  <span><span class="deva verse-first">अथ यदनाशकायनमित्याचक्षते ब्रह्मचर्यमेव तदेष ह्यात्मा न नश्यति यं ब्रह्मचर्येणानुविन्दतेऽथ यदरण्यायनमित्याचक्षते ब्रह्मचर्यमेव तत्तदरश्च ह वै ण्यश्चार्णवौ ब्रह्मलोके तृतीयस्यामितो दिवि तदैरं मदीयं सरस्तदश्वत्थः सोमसवनस्तदपराजिता पूर्ब्रह्मणः प्रभुविमितं हिरण्मयम्</span></span>
+</a>
+<a class="verse-link" href="verse-595.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 8.5.4</span><span class="bl-mr lang-mr">मंत्र 8.5.4</span></span>
+  <span><span class="deva verse-first">तद्य एवैतावरं च ण्यं चार्णवौ ब्रह्मलोके ब्रह्मचर्येणानुविन्दन्ति तेषामेवैष ब्रह्मलोकस्तेषां सर्वेषु लोकेषु कामचारो भवति</span></span>
+</a><h3 class="catch"><span class="bl-en lang-en">Khaṇḍa 6 — The Course after Death for the Illumined</span><span class="bl-mr lang-mr">खण्ड 6 — ज्ञानी लोकांचा मृत्यूनंतरचा मार्ग</span></h3>
+<a class="verse-link" href="verse-596.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 8.6.1</span><span class="bl-mr lang-mr">मंत्र 8.6.1</span></span>
+  <span><span class="deva verse-first">अथ या एता हृदयस्य नाड्यस्ताः पिङ्गलस्याणिम्नस्तिष्ठन्ति शुक्लस्य नीलस्य पीतस्य लोहितस्येत्यसौ वा आदित्यः पिङ्गल एष शुक्ल एष नील एष पीत एष लोहितः</span></span>
+</a>
+<a class="verse-link" href="verse-597.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 8.6.2</span><span class="bl-mr lang-mr">मंत्र 8.6.2</span></span>
+  <span><span class="deva verse-first">तद्यथा महापथ आतत उभौ ग्रामौ गच्छतीमं चामुं चैवमेवैता आदित्यस्य रश्मय उभौ लोकौ गच्छन्तीमं चामुं चामुष्मादादित्यात्प्रतायन्ते ता आसु नाडीषु सृप्ता आभ्यो नाडीभ्यः प्रतायन्ते तेऽमुष्मिन्नादित्ये सृप्ताः</span></span>
+</a>
+<a class="verse-link" href="verse-598.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 8.6.3</span><span class="bl-mr lang-mr">मंत्र 8.6.3</span></span>
+  <span><span class="deva verse-first">तद्यत्रैतत्सुप्तः समस्तः सम्प्रसन्नः स्वप्नं न विजानात्यासु तदा नाडीषु सृप्तो भवति तं न कश्चन पाप्मा स्पृशति तेजसा हि तदा सम्पन्नो भवति</span></span>
+</a>
+<a class="verse-link" href="verse-599.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 8.6.4</span><span class="bl-mr lang-mr">मंत्र 8.6.4</span></span>
+  <span><span class="deva verse-first">अथ यत्रैतदबलिमानं नीतो भवति तमभित आसीना आहुर्जानासि मां जानासि मामिति स यावदस्माच्छरीरादनुत्क्रान्तो भवति तावज्जानाति</span></span>
+</a>
+<a class="verse-link" href="verse-600.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 8.6.5</span><span class="bl-mr lang-mr">मंत्र 8.6.5</span></span>
+  <span><span class="deva verse-first">अथ यत्रैतदस्माच्छरीरादुत्क्रामत्यथैतैरेव रश्मिभिरूर्ध्वमाक्रमते स ओमिति वा होद्वा मीयते स यावत्क्षिप्येन्मनस्तावदादित्यं गच्छत्येतद्वै खलु लोकद्वारं विदुषां प्रपदनं निरोधोऽविदुषाम्</span></span>
+</a>
+<a class="verse-link" href="verse-601.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 8.6.6</span><span class="bl-mr lang-mr">मंत्र 8.6.6</span></span>
+  <span><span class="deva verse-first">तदेष श्लोकः।</span></span>
+</a><h3 class="catch"><span class="bl-en lang-en">Khaṇḍa 7 — The Person in the Eye</span><span class="bl-mr lang-mr">खण्ड 7 — नेत्रातील पुरुष</span></h3>
+<a class="verse-link" href="verse-602.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 8.7.1</span><span class="bl-mr lang-mr">मंत्र 8.7.1</span></span>
+  <span><span class="deva verse-first">य आत्मापहतपाप्मा विजरो विमृत्युर्विशोको विजिघत्सोऽपिपासः सत्यकामः सत्यसङ्कल्पः सोऽन्वेष्टव्यः स विजिज्ञासितव्यः स सर्वांश्च लोकानाप्नोति सर्वांश्च कामान्यस्तमात्मानमनुविद्य विजानातीति ह प्रजापतिरुवाच</span></span>
+</a>
+<a class="verse-link" href="verse-603.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 8.7.2</span><span class="bl-mr lang-mr">मंत्र 8.7.2</span></span>
+  <span><span class="deva verse-first">तद्धोभये देवासुरा अनुबुबुधिरे ते होचुर्हन्त तमात्मानमन्विच्छामो यमात्मानमन्विष्य सर्वांश्च लोकानाप्नोति सर्वांश्च कामानितीन्द्रो हैव देवानामभिप्रवव्राज विरोचनोऽसुराणां तौ हासंविदानावेव समित्पाणी प्रजापतिसकाशमाजग्मतुः</span></span>
+</a>
+<a class="verse-link" href="verse-604.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 8.7.3</span><span class="bl-mr lang-mr">मंत्र 8.7.3</span></span>
+  <span><span class="deva verse-first">तौ ह द्वात्रिंशतं वर्षाणि ब्रह्मचर्यमूषतुस्तौ ह प्रजापतिरुवाच किमिच्छन्ताववास्तमिति तौ होचतुर्य आत्मापहतपाप्मा विजरो विमृत्युर्विशोको विजिघत्सोऽपिपासः सत्यकामः सत्यसङ्कल्पः सोऽन्वेष्टव्यः स विजिज्ञासितव्यः स सर्वांश्च लोकानाप्नोति सर्वांश्च कामान्यस्तमात्मानमनुविद्य विजानातीति भगवतो वचो वेदयन्ते तमिच्छन्ताववास्तमिति</span></span>
+</a>
+<a class="verse-link" href="verse-605.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 8.7.4</span><span class="bl-mr lang-mr">मंत्र 8.7.4</span></span>
+  <span><span class="deva verse-first">तौ ह प्रजापतिरुवाच य एषोऽक्षिणि पुरुषो दृश्यत एष आत्मेति होवाचैतदमृतमभयमेतद्ब्रह्मेत्यथ योऽयं भगवोऽप्सु परिख्यायते यश्चायमादर्शे कतम एष इत्येष उ एवैषु सर्वेष्वन्तेषु परिख्यायत इति होवाच</span></span>
+</a><h3 class="catch"><span class="bl-en lang-en">Khaṇḍa 8 — The Doctrine of the Demons</span><span class="bl-mr lang-mr">खण्ड 8 — असुरांचा सिद्धांत</span></h3>
+<a class="verse-link" href="verse-606.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 8.8.1</span><span class="bl-mr lang-mr">मंत्र 8.8.1</span></span>
+  <span><span class="deva verse-first">उदशराव आत्मानमवेक्ष्य यदात्मनो न विजानीथस्तन्मे प्रब्रूतमिति तौ होदशरावेऽवेक्षांचक्राते तौ ह प्रजापतिरुवाच किं पश्यथ इति तौ होचतुः सर्वमेवेदमावां भगव आत्मानं पश्याव आ लोमभ्य आ नखेभ्यः प्रतिरूपमिति॥</span></span>
+</a>
+<a class="verse-link" href="verse-607.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 8.8.2</span><span class="bl-mr lang-mr">मंत्र 8.8.2</span></span>
+  <span><span class="deva verse-first">तौ ह प्रजापतिरुवाच साध्वलंकृतौ सुवसनौ परिष्कृतौ भूत्वोदशरावेऽवेक्षेथामिति तौ ह साध्वलंकृतौ सुवसनौ परिष्कृतौ भूत्वोदशरावेऽवेक्षांचक्राते तौ ह प्रजापतिरुवाच किं पश्यथ इति॥</span></span>
+</a>
+<a class="verse-link" href="verse-608.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 8.8.3</span><span class="bl-mr lang-mr">मंत्र 8.8.3</span></span>
+  <span><span class="deva verse-first">तौ होचतुर्यथैवेदमावां भगवः साध्वलंकृतौ सुवसनौ परिष्कृतौ स्व एवमेवेमौ भगवः साध्वलंकृतौ सुवसनौ परिष्कृतावित्येष आत्मेति होवाचैतदमृतमभयमेतद्ब्रह्मेति तौ ह शान्तहृदयौ प्रवव्रजतुः॥</span></span>
+</a>
+<a class="verse-link" href="verse-609.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 8.8.4</span><span class="bl-mr lang-mr">मंत्र 8.8.4</span></span>
+  <span><span class="deva verse-first">तौ हान्वीक्ष्य प्रजापतिरुवाचानुपलभ्यात्मानमननुविद्य व्रजतो यतर एतदुपनिषदो भविष्यन्ति देवा वासुरा वा ते पराभविष्यन्तीति स ह शान्तहृदय एव विरोचनोऽसुराञ्जगाम तेभ्यो हैतामुपनिषदं प्रोवाचात्मैवेह महय्य आत्मा परिचर्य आत्मानमेवेह महयन्नात्मानं परिचरन्नुभौ लोकाववाप्नोतीमं चामुं चेति॥</span></span>
+</a>
+<a class="verse-link" href="verse-610.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 8.8.5</span><span class="bl-mr lang-mr">मंत्र 8.8.5</span></span>
+  <span><span class="deva verse-first">तस्मादप्यद्येहाददानमश्रद्दधानमयजमानमाहुरासुरो बतेत्यसुराणां ह्येषोपनिषत्प्रेतस्य शरीरं भिक्षया वसनेनालंकारेणेति संस्कुर्वन्त्येतेन ह्यमुं लोकं जेष्यन्तो मन्यन्ते॥</span></span>
+</a><h3 class="catch"><span class="bl-en lang-en">Khaṇḍa 9 — The Shadow Self is Perishable</span><span class="bl-mr lang-mr">खण्ड 9 — छायात्मा नाशवंत आहे</span></h3>
+<a class="verse-link" href="verse-611.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 8.9.1</span><span class="bl-mr lang-mr">मंत्र 8.9.1</span></span>
+  <span><span class="deva verse-first">अथ हेन्द्रोऽप्राप्यैव देवानेतद्भयं ददर्श यथैव खल्वयमस्मिञ्छरीरे साध्वलंकृते साध्वलंकृतो भवति सुवसने सुवसनः परिष्कृते परिष्कृत एवमेवायमस्मिन्नन्धेऽन्धो भवति स्रामे स्रामः परिवृक्णे परिवृक्णोऽस्यैव शरीरस्य नाशमन्वेष नश्यति नाहमत्र भोग्यं पश्यामीति॥</span></span>
+</a>
+<a class="verse-link" href="verse-612.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 8.9.2</span><span class="bl-mr lang-mr">मंत्र 8.9.2</span></span>
+  <span><span class="deva verse-first">स समित्पाणिः पुनरेयाय तं ह प्रजापतिरुवाच मघवन्यच्छान्तहृदयः प्राव्राजीः सार्धं विरोचनेन किमिच्छन्पुनरागम इति स होवाच यथैव खल्वयं भगवोऽस्मिञ्छरीरे साध्वलंकृते साध्वलंकृतो भवति सुवसने सुवसनः परिष्कृते परिष्कृत एवमेवायमस्मिन्नन्धेऽन्धो भवति स्रामे स्रामः परिवृक्णे परिवृक्णोऽस्यैव शरीरस्य नाशमन्वेष नश्यति नाहमत्र भोग्यं पश्यामीति॥</span></span>
+</a>
+<a class="verse-link" href="verse-613.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 8.9.3</span><span class="bl-mr lang-mr">मंत्र 8.9.3</span></span>
+  <span><span class="deva verse-first">एवमेवैष मघवन्निति होवाचैतं त्वेव ते भूयोऽनुव्याख्यास्यामि वसापराणि द्वात्रिंशतं वर्षाणीति स हापराणि द्वात्रिंशतं वर्षाण्युवास तस्मै होवाच॥</span></span>
+</a><h3 class="catch"><span class="bl-en lang-en">Khaṇḍa 10 — The Dream Self</span><span class="bl-mr lang-mr">खण्ड 10 — स्वप्नात्मा</span></h3>
+<a class="verse-link" href="verse-614.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 8.10.1</span><span class="bl-mr lang-mr">मंत्र 8.10.1</span></span>
+  <span><span class="deva verse-first">य एष स्वप्ने महीयमानश्चरत्येष आत्मेति होवाचैतदमृतमभयमेतद्ब्रह्मेति स ह शान्तहृदयः प्रवव्राज स हाप्राप्यैव देवानेतद्भयं ददर्श तद्यद्यपीदं शरीरमन्धं भवत्यनन्धः स भवति यदि स्राममस्रामो नैवैषोऽस्य दोषेण दुष्यति॥</span></span>
+</a>
+<a class="verse-link" href="verse-615.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 8.10.2</span><span class="bl-mr lang-mr">मंत्र 8.10.2</span></span>
+  <span><span class="deva verse-first">न वधेनास्य हन्यते नास्य स्राम्येण स्रामो घ्नन्ति त्वेवैनं विच्छादयन्तीवाप्रियवेत्तेव भवत्यपि रोदितीव नाहमत्र भोग्यं पश्यामीति॥</span></span>
+</a>
+<a class="verse-link" href="verse-616.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 8.10.3</span><span class="bl-mr lang-mr">मंत्र 8.10.3</span></span>
+  <span><span class="deva verse-first">स समित्पाणिः पुनरेयाय तं ह प्रजापतिरुवाच मघवन्यच्छान्तहृदयः प्राव्राजीः किमिच्छन्पुनरागम इति स होवाच तद्यद्यपीदं भगवः शरीरमन्धं भवत्यनन्धः स भवति यदि स्राममस्रामो नैवैषोऽस्य दोषेण दुष्यति॥</span></span>
+</a>
+<a class="verse-link" href="verse-617.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 8.10.4</span><span class="bl-mr lang-mr">मंत्र 8.10.4</span></span>
+  <span><span class="deva verse-first">न वधेनास्य हन्यते नास्य स्राम्येण स्रामो घ्नन्ति त्वेवैनं विच्छादयन्तीवाप्रियवेत्तेव भवत्यपि रोदितीव नाहमत्र भोग्यं पश्यामीत्येवमेवैष मघवन्निति होवाचैतं त्वेव ते भूयोऽनुव्याख्यास्यामि वसापराणि द्वात्रिंशतं वर्षाणीति स हापराणि द्वात्रिंशतं वर्षाण्युवास तस्मै होवाच॥</span></span>
+</a><h3 class="catch"><span class="bl-en lang-en">Khaṇḍa 11 — The Self in Dreamless Sleep</span><span class="bl-mr lang-mr">खण्ड 11 — सुषुप्तीतील आत्मा</span></h3>
+<a class="verse-link" href="verse-618.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 8.11.1</span><span class="bl-mr lang-mr">मंत्र 8.11.1</span></span>
+  <span><span class="deva verse-first">तद्यत्रैतत्सुप्तः समस्तः सम्प्रसन्नः स्वप्नं न विजानात्येष आत्मेति होवाचैतदमृतमभयमेतद्ब्रह्मेति स ह शान्तहृदयः प्रवव्राज स हाप्राप्यैव देवानेतद्भयं ददर्श नाह खल्वयमेवं सम्प्रत्यात्मानं जानात्ययमहमस्मीति नो एवेमानि भूतानि विनाशमेवापीतो भवति नाहमत्र भोग्यं पश्यामीति॥</span></span>
+</a>
+<a class="verse-link" href="verse-619.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 8.11.2</span><span class="bl-mr lang-mr">मंत्र 8.11.2</span></span>
+  <span><span class="deva verse-first">स समित्पाणिः पुनरेयाय तं ह प्रजापतिरुवाच मघवन्यच्छान्तहृदयः प्राव्राजीः किमिच्छन्पुनरागम इति स होवाच नाह खल्वयं भगव एवं सम्प्रत्यात्मानं जानात्ययमहमस्मीति नो एवेमानि भूतानि विनाशमेवापीतो भवति नाहमत्र भोग्यं पश्यामीति॥</span></span>
+</a>
+<a class="verse-link" href="verse-620.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 8.11.3</span><span class="bl-mr lang-mr">मंत्र 8.11.3</span></span>
+  <span><span class="deva verse-first">एवमेवैष मघवन्निति होवाचैतं त्वेव ते भूयोऽनुव्याख्यास्यामि नो एवान्यत्रैतस्माद्वसापराणि पञ्च वर्षाणीति स हापराणि पञ्च वर्षाण्युवास तान्येकशतं संपेदुरेतत्तद्यदाहुरेकशतं ह वै वर्षाणि मघवान्प्रजापतौ ब्रह्मचर्यमुवास तस्मै होवाच॥</span></span>
+</a><h3 class="catch"><span class="bl-en lang-en">Khaṇḍa 12 — The Incorporeal Self</span><span class="bl-mr lang-mr">खण्ड 12 — अशरीरी आत्मा</span></h3>
+<a class="verse-link" href="verse-621.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 8.12.1</span><span class="bl-mr lang-mr">मंत्र 8.12.1</span></span>
+  <span><span class="deva verse-first">मघवन्मर्त्यं वा इदं शरीरमात्तं मृत्युना तदस्यामृतस्याशरीरस्यात्मनोऽधिष्ठानमात्तो वै सशरीरः प्रियाप्रियाभ्यां न वै सशरीरस्य सतः प्रियाप्रिययोरपहतिरस्त्यशरीरं वाव सन्तं न प्रियाप्रिये स्पृशतः॥</span></span>
+</a>
+<a class="verse-link" href="verse-622.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 8.12.2</span><span class="bl-mr lang-mr">मंत्र 8.12.2</span></span>
+  <span><span class="deva verse-first">अशरीरो वायुरभ्रं विद्युत्स्तनयित्नुरशरीराण्येतानि तद्यथैतान्यमुष्मादाकाशात्समुत्थाय परं ज्योतिरुपसम्पद्य स्वेन रूपेणाभिनिष्पद्यन्ते॥</span></span>
+</a>
+<a class="verse-link" href="verse-623.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 8.12.3</span><span class="bl-mr lang-mr">मंत्र 8.12.3</span></span>
+  <span><span class="deva verse-first">एवमेवैष सम्प्रसादोऽस्माच्छरीरात्समुत्थाय परं ज्योतिरुपसम्पद्य स्वेन रूपेणाभिनिष्पद्यते स उत्तमपुरुषः स तत्र पर्येति जक्षत्क्रीडन् रममाणः स्त्रीभिर्वा यानैर्वा ज्ञातिभिर्वा नोपजनं स्मरन्निदं शरीरं स यथा प्रयोग्य आचरणे युक्त एवमेवायमस्मिञ्छरीरे प्राणो युक्तः॥</span></span>
+</a>
+<a class="verse-link" href="verse-624.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 8.12.4</span><span class="bl-mr lang-mr">मंत्र 8.12.4</span></span>
+  <span><span class="deva verse-first">अथ यत्रैतदाकाशमनुविषण्णं चक्षुः स चाक्षुषः पुरुषो दर्शनाय चक्षुरथ यो वेदेदं जिघ्राणीति स आत्मा गन्धाय घ्राणमथ यो वेदेदमभिव्याहराणीति स आत्माभिव्याहाराय वागथ यो वेदेदं शृणवानीति स आत्मा श्रवणाय श्रोत्रम्॥</span></span>
+</a>
+<a class="verse-link" href="verse-625.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 8.12.5</span><span class="bl-mr lang-mr">मंत्र 8.12.5</span></span>
+  <span><span class="deva verse-first">अथ यो वेदेदं मन्वानीति स आत्मा मनोऽस्य दैवं चक्षुः स वा एष एतेन दैवेन चक्षुषा मनसैतान्कामान्पश्यन्रमते [य एते ब्रह्मलोके ]॥</span></span>
+</a>
+<a class="verse-link" href="verse-626.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 8.12.6</span><span class="bl-mr lang-mr">मंत्र 8.12.6</span></span>
+  <span><span class="deva verse-first">य एते ब्रह्मलोके तं वा एतं देवा आत्मानमुपासते तस्मात्तेषां सर्वे च लोका आत्ताः सर्वे च कामाः स सर्वांश्च लोकानाप्नोति सर्वांश्च कामान्यस्तमात्मानमनुविद्य विजानातीति ह प्रजापतिरुवाच प्रजापतिरुवाच॥॥</span></span>
+</a><h3 class="catch"><span class="bl-en lang-en">Khaṇḍa 13</span><span class="bl-mr lang-mr">खण्ड 13</span></h3>
+<a class="verse-link" href="verse-627.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 8.13.1</span><span class="bl-mr lang-mr">मंत्र 8.13.1</span></span>
+  <span><span class="deva verse-first">श्यामाच्छबलं प्रपद्ये शबलाच्छ्यामं प्रपद्येऽश्व इव रोमाणि विधूय पापं चन्द्र इव राहोर्मुखात्प्रमुच्य धूत्वा शरीरमकृतं कृतात्मा ब्रह्मलोकमभिसम्भवामीत्यभिसम्भवामीति॥</span></span>
+</a><h3 class="catch"><span class="bl-en lang-en">Khaṇḍa 14 — The Prayer of a Seeker of Eternal Life</span><span class="bl-mr lang-mr">खण्ड 14 — अमरत्वाच्या साधकाची प्रार्थना</span></h3>
+<a class="verse-link" href="verse-628.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 8.14.1</span><span class="bl-mr lang-mr">मंत्र 8.14.1</span></span>
+  <span><span class="deva verse-first">आकाशो वै नाम नामरूपयोर्निर्वहिता ते यदन्तरा तद्ब्रह्म तदमृतं स आत्मा प्रजापतेः सभां वेश्म प्रपद्ये यशोऽहं भवामि ब्राह्मणानां यशो राज्ञां यशो विशां यशोऽहमनुप्रापत्सि स हाहं यशसां यशः श्येतमदत्कमदत्कं श्येतं लिन्दु माभिगां लिन्दु माभिगाम्॥</span></span>
+</a><h3 class="catch"><span class="bl-en lang-en">Khaṇḍa 15</span><span class="bl-mr lang-mr">खण्ड 15</span></h3>
+<a class="verse-link" href="verse-629.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 8.15.1</span><span class="bl-mr lang-mr">मंत्र 8.15.1</span></span>
+  <span><span class="deva verse-first">तद्धैतद्ब्रह्मा प्रजापतय उवाच प्रजापतिर्मनवे मनुः प्रजाभ्य आचार्यकुलाद्वेदमधीत्य यथाविधानं गुरोः कर्मातिशेषेणाभिसमावृत्य कुटुम्बे शुचौ देशे स्वाध्यायमधीयानो धार्मिकान्विदधदात्मनि सर्वेन्द्रियाणि सम्प्रतिष्ठाप्याहिंसन्सर्वभूतान्यन्यत्र तीर्थेभ्यः स खल्वेवं वर्तयन्यावदायुषं ब्रह्मलोकमभिसम्पद्यते न च पुनरावर्तते न च पुनरावर्तते॥</span></span>
+</a>
+<div class="pagenav"><a href="../adhyaya-07/index.html"><div class="lbl">&larr; Previous chapter</div><div>Chapter 7 — The Bhūmā-vidyā: Nārada and Sanatkumāra</div></a><a class="next" href="../index.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Chāndogya library</div></a></div>
+
+<div class="jayjay end deva">॥ ॐ आप्यायन्तु ममाङ्गानि ॥</div>
+<div class="footer"><span class="bl-en lang-en">Chāndogya Upaniṣad Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">छान्दोग्य उपनिषद अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'chandogya-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+<script>(function(){document.querySelectorAll('form.goto').forEach(function(f){f.addEventListener('submit',function(e){e.preventDefault();
+var k=parseInt(f.k.value,10),m=parseInt(f.getAttribute('data-max'),10);
+if(!k||k<1||k>m){f.k.setCustomValidity('1–'+m);f.k.reportValidity();return;}f.k.setCustomValidity('');
+location.href=f.getAttribute('data-pat').replace('{k}',k);});});})();</script>
+</body>
+</html>

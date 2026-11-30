@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chapter 7 — The Bhūmā-vidyā: Nārada and Sanatkumāra — Chāndogya Upaniṣad</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+.pair-mr{display:block;margin-top:.45rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+.bhashya{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 1rem}
+.bhashya .bhashya-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;
+  color:var(--muted);margin-bottom:.5rem}
+.bhashya .deva{font-size:1.08rem;line-height:2}
+.chandas{font-size:.9rem;color:var(--muted)}
+table.facts,table.tbl{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.98rem}
+table.facts th,table.facts td,table.tbl th,table.tbl td{border:1px solid var(--border);
+  padding:.55rem .8rem;text-align:left;vertical-align:top;background:var(--card)}
+table.facts th{width:11rem;color:var(--accent);background:var(--accent-soft);font-weight:bold}
+table.tbl th{color:var(--accent);background:var(--accent-soft)}
+.about-card{display:block;background:#f7f1e3;border:1px solid var(--gold);border-radius:12px;
+  padding:1.2rem 1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink)}
+.about-card:hover{border-color:var(--accent)}
+.about-card h3{margin:0 0 .3rem;color:var(--accent);font-size:1.25rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/.glance{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:.9rem 1.1rem;margin:1rem 0}
+.glance h3{margin:.1rem 0 .4rem;font-size:1.05rem;color:var(--accent)}.glance ul{margin:.2rem 0 0;padding-left:1.2rem}.glance li{margin:.25rem 0}.glance a{color:var(--accent)}
+body[data-lang="both"] .crumb .bl-mr,body[data-lang="both"] .here .bl-mr,body[data-lang="both"] th .bl-mr,body[data-lang="both"] h2 .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .crumb .bl-mr::before,body[data-lang="both"] .here .bl-mr::before,body[data-lang="both"] th .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] h2 .bl-mr::before{content:" / ";opacity:.6}/*IDX-CSS*/
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../index.html"><span>&#x0950;</span> Chāndogya Upaniṣad Study</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ ॐ आप्यायन्तु ममाङ्गानि ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Chāndogya</span><span class="bl-mr lang-mr">छान्दोग्य</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Chapter 7 — The Bhūmā-vidyā: Nārada and Sanatkumāra</span><span class="bl-mr lang-mr">अध्याय 7 — भूमाविद्या: नारद आणि सनत्कुमार</span></span>
+</div>
+<h1><span class="bl-en lang-en">Chapter 7 — The Bhūmā-vidyā: Nārada and Sanatkumāra</span><span class="bl-mr lang-mr">अध्याय 7 — भूमाविद्या: नारद आणि सनत्कुमार</span></h1>
+<div class="deva" style="font-size:1.4rem;color:var(--muted)">सप्तमोऽध्यायः</div>
+<p class="meta">Nārada, master of every science yet full of sorrow, is led up a ladder of meditation from name to prāṇa, and then from truth down to the bliss that is the Infinite · Units 7.1.1–7.26.2 &middot; 26 khaṇḍas &middot; 51 mantras</p>
+<div class="lang-en"><div class="trans-label">English</div><p>Nārada comes to Sanatkumāra with a confession: he knows the four Vedas and a long roll of sciences besides, &#x27;but I am only a knower of the mantras, revered sir; I do not know the Self — and I am full of sorrow: take me across sorrow.&#x27; Sanatkumāra begins where he stands: all that learning is name alone. Then the ascent begins, each object of meditation declared greater than the last as Nārada asks, &#x27;is there anything greater?&#x27; — name; speech; mind; will; thought; meditation; understanding; strength, by which one man makes a hundred scholars tremble; food; water; fire; space, in which sun, moon and stars are set; memory; hope; and at last prāṇa, on which all rest as spokes on the hub of a wheel. Yet beyond the meditator stands the ativādin, who speaks beyond all from truth — and the ladder turns inward: one speaks truth when one knows, knows when one reflects, reflects when one has faith, faith when one is steadfast, steadfast when one acts — and no one acts without happiness. &#x27;That which is the Infinite (bhūmā) is bliss; there is no bliss in the finite.&#x27; The Infinite is that in which one sees, hears and knows nothing else; it is below, above, behind, before — it is the Self, and for the seer purity of food becomes purity of mind and firm remembrance.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>नारद एक कबुली घेऊन सनत्कुमारांकडे येतात: त्यांना चार वेद आणि त्याशिवाय शास्त्रांची लांबलचक यादीही माहीत आहे, &#x27;पण पूज्य, मी फक्त मंत्रांचा ज्ञाता आहे; मी आत्म्याला जाणत नाही — आणि मी दुःखाने भरलेलो आहे: मला दुःखाच्या पलीकडे न्या.&#x27; सनत्कुमार ते जिथे उभे आहेत तिथूनच सुरू करतात: ते सर्व शिक्षण म्हणजे केवळ नाम. मग आरोहण सुरू होते, नारद &#x27;यापेक्षा मोठे काही आहे का?&#x27; असे विचारत असताना ध्यानाची प्रत्येक वस्तू मागच्यापेक्षा मोठी जाहीर केली जाते — नाम; वाणी; मन; संकल्प; चित्त; ध्यान; विज्ञान; बल, ज्याने एक मनुष्य शंभर विद्वानांना थरथर कापायला लावतो; अन्न; जल; तेज; आकाश, ज्यात सूर्य, चंद्र व तारे बसवलेले आहेत; स्मृती; आशा; आणि शेवटी प्राण, ज्यावर सर्व काही चाकाच्या नाभीवर अरे बांधल्याप्रमाणे टेकलेले आहे. तरी ध्यान करणाऱ्याच्याही पलीकडे अतिवादी उभा आहे, जो सत्यातून सर्वांच्या पलीकडे बोलतो — आणि शिडी आत वळते: जो जाणतो तोच सत्य बोलतो, जो मनन करतो तोच जाणतो, ज्याला श्रद्धा आहे तोच मनन करतो, जो निष्ठावान आहे त्यालाच श्रद्धा असते, जो निष्ठावान आहे तोच कर्म करतो — आणि आनंदाशिवाय कोणीही कर्म करत नाही. &#x27;जे अनंत (भूमा) आहे तेच सुख आहे; मर्यादितात (अल्प) सुख नाही.&#x27; अनंत म्हणजे ते ज्यात मनुष्य दुसरे काही पाहत नाही, ऐकत नाही, जाणत नाही; ते खाली आहे, वर आहे, मागे आहे, पुढे आहे — तेच आत्मा आहे, आणि पाहणाऱ्यासाठी अन्नाची शुद्धता मनाची शुद्धता व दृढ स्मृती बनते.</p></div>
+<ul class="themes lang-en"><li>&#x27;I know the mantras, revered sir, but I do not know the Self; I am full of sorrow — take me across sorrow&#x27; (7.1.2–3)</li><li>The ladder of meditation: name, speech, mind, will, thought, meditation, understanding, strength, food, water, fire, space, memory, hope, prāṇa (7.2.1–7.15.4)</li><li>&#x27;Everything rests on prāṇa, as spokes are fastened on the hub of a wheel&#x27; (7.15.1)</li><li>The true ativādin speaks from truth; and truth rests on knowing, knowing on reflection, reflection on faith (7.16.1–7.19.1)</li><li>&#x27;That which is the Infinite (bhūmā) is bliss; there is no bliss in the finite (alpa)&#x27; (7.23.1)</li><li>&#x27;The Infinite is that in which one sees nothing else, hears nothing else, knows nothing else&#x27; — and it is the Self (7.24.1, 7.25.2)</li><li>&#x27;From purity of food, purity of the inner organ; from that, firm remembrance&#x27; — āhāra-śuddhau sattva-śuddhiḥ (7.26.2)</li></ul><ul class="themes lang-mr"><li>&#x27;पूज्य, मी मंत्र जाणतो, पण आत्म्याला जाणत नाही; मी दुःखाने भरलेलो आहे — मला दुःखाच्या पलीकडे न्या&#x27; (7.1.2–3)</li><li>ध्यानाची शिडी: नाम, वाणी, मन, संकल्प, चित्त, ध्यान, विज्ञान, बल, अन्न, जल, तेज, आकाश, स्मृती, आशा, प्राण (7.2.1–7.15.4)</li><li>&#x27;सर्व काही प्राणावर टेकलेले आहे, जसे चाकाच्या अऱ्या नाभीवर बांधलेल्या असतात&#x27; (7.15.1)</li><li>खरा अतिवादी सत्यातून बोलतो; आणि सत्य ज्ञानावर, ज्ञान मननावर, मनन श्रद्धेवर टेकलेले आहे (7.16.1–7.19.1)</li><li>&#x27;जे अनंत (भूमा) आहे तेच सुख आहे; अल्पात (मर्यादितात) सुख नाही&#x27; (7.23.1)</li><li>&#x27;अनंत म्हणजे ते ज्यात दुसरे काही दिसत नाही, ऐकू येत नाही, कळत नाही&#x27; — आणि तेच आत्मा (7.24.1, 7.25.2)</li><li>&#x27;अन्नशुद्धीने सत्त्वशुद्धी; तिच्याने दृढ स्मृती&#x27; — आहारशुद्धौ सत्त्वशुद्धिः (7.26.2)</li></ul>
+<form class="goto" data-pat="verse-{k}.html" data-max="567"><span><span class="bl-en lang-en">Go to</span><span class="bl-mr lang-mr">येथे जा</span>:</span><label><span class="bl-en lang-en">mantra</span><span class="bl-mr lang-mr">मंत्र</span> <input name="k" type="number" min="1" max="567" required></label><button type="submit"><span class="bl-en lang-en">Go</span><span class="bl-mr lang-mr">जा</span></button></form>
+<h2><span class="bl-en lang-en">Mantras</span><span class="bl-mr lang-mr">मंत्र</span></h2>
+<h3 class="catch"><span class="bl-en lang-en">Khaṇḍa 1</span><span class="bl-mr lang-mr">खण्ड 1</span></h3>
+<a class="verse-link" href="verse-517.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 7.1.1</span><span class="bl-mr lang-mr">मंत्र 7.1.1</span></span>
+  <span><span class="deva verse-first">अधीहि भगव इति होपससाद सनत्कुमारं नारदस्तं होवाच यद्वेत्थ तेन मोपसीद ततस्त ऊर्ध्वं वक्ष्यामीति स होवाच॥</span></span>
+</a>
+<a class="verse-link" href="verse-518.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 7.1.2</span><span class="bl-mr lang-mr">मंत्र 7.1.2</span></span>
+  <span><span class="deva verse-first">ऋग्वेदं भगवोऽध्येमि यजुर्वेदं सामवेदमाथर्वणं चतुर्थमितिहासपुराणं पञ्चमं वेदानां वेदं पित्र्यं राशिं दैवं निधिं वाकोवाक्यमेकायनं देवविद्यां ब्रह्मविद्यां भूतविद्यां क्षत्रविद्यां नक्षत्रविद्यां सर्पदेवजनविद्यामेतद्भगवोऽध्येमि॥</span></span>
+</a>
+<a class="verse-link" href="verse-519.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 7.1.3</span><span class="bl-mr lang-mr">मंत्र 7.1.3</span></span>
+  <span><span class="deva verse-first">सोऽहं भगवो मन्त्रविदेवास्मि नात्मविच्छ्रुतं ह्येव मे भगवद्दृशेभ्यस्तरति शोकमात्मविदिति सोऽहं भगवः शोचामि तं मा भगवाञ्छोकस्य पारं तारयत्विति तं होवाच यद्वै किंचैतदध्यगीष्ठा नामैवैतत्॥</span></span>
+</a>
+<a class="verse-link" href="verse-520.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 7.1.4</span><span class="bl-mr lang-mr">मंत्र 7.1.4</span></span>
+  <span><span class="deva verse-first">नाम वा ऋग्वेदो यजुर्वेदः सामवेद आथर्वणश्चतुर्थ इतिहासपुराणः पञ्चमो वेदानां वेदः पित्र्यो राशिर्दैवो निधिर्वाकोवाक्यमेकायनं देवविद्या ब्रह्मविद्या भूतविद्या क्षत्रविद्या नक्षत्रविद्या सर्पदेवजनविद्या नामैवैतन्नामोपास्स्वेति॥</span></span>
+</a>
+<a class="verse-link" href="verse-521.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 7.1.5</span><span class="bl-mr lang-mr">मंत्र 7.1.5</span></span>
+  <span><span class="deva verse-first">स यो नाम ब्रह्मेत्युपास्ते यावन्नाम्नो गतं तत्रास्य यथाकामचारो भवति यो नाम ब्रह्मेत्युपास्तेऽस्ति भगवो नाम्नो भूय इति नाम्नो वाव भूयोऽस्तीति तन्मे भगवान्ब्रवीत्विति॥</span></span>
+</a><h3 class="catch"><span class="bl-en lang-en">Khaṇḍa 2</span><span class="bl-mr lang-mr">खण्ड 2</span></h3>
+<a class="verse-link" href="verse-522.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 7.2.1</span><span class="bl-mr lang-mr">मंत्र 7.2.1</span></span>
+  <span><span class="deva verse-first">वाग्वाव नाम्नो भूयसी वाग्वा ऋग्वेदं विज्ञापयति यजुर्वेदं सामवेदमाथर्वणं चतुर्थमितिहासपुराणं पञ्चमं वेदानां वेदं पित्र्यं राशिं दैवं निधिं वाकोवाक्यमेकायनं देवविद्यां ब्रह्मविद्यां भूतविद्यां क्षत्रविद्यां सर्पदेवजनविद्यां दिवं च पृथिवीं च वायुं चाकाशं चापश्च तेजश्च देवांश्च मनुष्यांश्च पशूंश्च वयांसि च तृणवनस्पतीञ्श्वापदान्याकीटपतङ्गपिपीलकं धर्मं चाधर्मं च सत्यं चानृतं च साधु चासाधु च हृदयज्ञं चाहृदयज्ञं च यद्वै वाङ्नाभविष्यन्न धर्मो नाधर्मो व्यज्ञापयिष्यन्न सत्यं नानृतं न साधु नासाधु न हृदयज्ञो नाहृदयज्ञो वागेवैतत्सर्वं विज्ञापयति वाचमुपास्स्वेति॥</span></span>
+</a>
+<a class="verse-link" href="verse-523.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 7.2.2</span><span class="bl-mr lang-mr">मंत्र 7.2.2</span></span>
+  <span><span class="deva verse-first">स यो वाचं ब्रह्मेत्युपास्ते यावद्वाचो गतं तत्रास्य यथाकामचारो भवति यो वाचं ब्रह्मेत्युपास्तेऽस्ति भगवो वाचो भूय इति वाचो वाव भूयोऽस्तीति तन्मे भगवान्ब्रवीत्विति॥</span></span>
+</a><h3 class="catch"><span class="bl-en lang-en">Khaṇḍa 3</span><span class="bl-mr lang-mr">खण्ड 3</span></h3>
+<a class="verse-link" href="verse-524.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 7.3.1</span><span class="bl-mr lang-mr">मंत्र 7.3.1</span></span>
+  <span><span class="deva verse-first">मनो वाव वाचो भूयो यथा वै द्वे वामलके द्वे वा कोले द्वौ वाक्षौ मुष्टिरनुभवत्येवं वाचं च नाम च मनोऽनुभवति स यदा मनसा मनस्यति मन्त्रानधीयीयेत्यथाधीते कर्माणि कुर्वीयेत्यथ कुरुते पुत्रांश्च पशूंश्चेच्छेयेत्यथेच्छत इमं च लोकममुं चेच्छेयेत्यथेच्छते मनो ह्यात्मा मनो हि लोको मनो हि ब्रह्म मन उपास्स्वेति॥</span></span>
+</a>
+<a class="verse-link" href="verse-525.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 7.3.2</span><span class="bl-mr lang-mr">मंत्र 7.3.2</span></span>
+  <span><span class="deva verse-first">स यो मनो ब्रह्मेत्युपास्ते यावन्मनसो गतं तत्रास्य यथाकामचारो भवति यो मनो ब्रह्मेत्युपास्तेऽस्ति भगवो मनसो भूय इति मनसो वाव भूयोऽस्तीति तन्मे भगवान्ब्रवीत्विति॥</span></span>
+</a><h3 class="catch"><span class="bl-en lang-en">Khaṇḍa 4</span><span class="bl-mr lang-mr">खण्ड 4</span></h3>
+<a class="verse-link" href="verse-526.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 7.4.1</span><span class="bl-mr lang-mr">मंत्र 7.4.1</span></span>
+  <span><span class="deva verse-first">सङ्कल्पो वाव मनसो भूयान्यदा वै सङ्कल्पयतेऽथ मनस्यत्यथ वाचमीरयति तामु नाम्नीरयति नाम्नि मन्त्रा एकं भवन्ति मन्त्रेषु कर्माणि॥</span></span>
+</a>
+<a class="verse-link" href="verse-527.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 7.4.2</span><span class="bl-mr lang-mr">मंत्र 7.4.2</span></span>
+  <span><span class="deva verse-first">तानि ह वा एतानि सङ्कल्पैकायनानि सङ्कल्पात्मकानि सङ्कल्पे प्रतिष्ठितानि समक्लृप्तां द्यावापृथिवी समकल्पेतां वायुश्चाकाशं च समकल्पन्तापश्च तेजश्च तेषां सङ्क्लृप्त्यै वर्षं सङ्कल्पते वर्षस्य संक्लृप्त्या अन्नं सङ्कल्पतेऽन्नस्य सङ्क्लृप्त्यै प्राणाः सङ्कल्पन्ते प्राणानां सङ्क्लृप्त्यै मन्त्राः सङ्कल्पन्ते मन्त्राणां सङ्क्लृप्त्यै कर्माणि सङ्कल्पन्ते कर्मणां सङ्क्लृप्त्यै लोकः सङ्कल्पते लोकस्य सङ्क्लृप्त्यै सर्वं सङ्कल्पते स एष सङ्कल्पः सङ्कल्पमुपास्स्वेति॥</span></span>
+</a>
+<a class="verse-link" href="verse-528.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 7.4.3</span><span class="bl-mr lang-mr">मंत्र 7.4.3</span></span>
+  <span><span class="deva verse-first">स यः सङ्कल्पं ब्रह्मेत्युपास्ते संक्लृप्तान्वै स लोकान्ध्रुवान्ध्रुवः प्रतिष्ठितान् प्रतिष्ठितोऽव्यथमानानव्यथमानोऽभिसिध्यति यावत्संकल्पस्य गतं तत्रास्य यथाकामचारो भवति यः सङ्कल्पं ब्रह्मेत्युपास्तेऽस्ति भगवः सङ्कल्पाद्भूय इति सङ्कल्पाद्वाव भूयोऽस्तीति तन्मे भगवान्ब्रवीत्विति॥</span></span>
+</a><h3 class="catch"><span class="bl-en lang-en">Khaṇḍa 5</span><span class="bl-mr lang-mr">खण्ड 5</span></h3>
+<a class="verse-link" href="verse-529.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 7.5.1</span><span class="bl-mr lang-mr">मंत्र 7.5.1</span></span>
+  <span><span class="deva verse-first">चित्तं वाव सङ्कल्पाद्भूयो यदा वै चेतयतेऽथ सङ्कल्पयतेऽथ मनस्यत्यथ वाचमीरयति तामु नाम्नीरयति नाम्नि मन्त्रा एकं भवन्ति मन्त्रेषु कर्माणि॥</span></span>
+</a>
+<a class="verse-link" href="verse-530.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 7.5.2</span><span class="bl-mr lang-mr">मंत्र 7.5.2</span></span>
+  <span><span class="deva verse-first">तानि ह वा एतानि चित्तैकायनानि चित्तात्मानि चित्ते प्रतिष्ठितानि तस्माद्यद्यपि बहुविदचित्तो भवति नायमस्तीत्येवैनमाहुर्यदयं वेद यद्वा अयं विद्वान्नेत्थमचित्तः स्यादित्यथ यद्यल्पविच्चित्तवान्भवति तस्मा एवोत शुश्रूषन्ते चित्तं ह्येवैषामेकायनं चित्तमात्मा चित्तं प्रतिष्ठा चित्तमुपास्स्वेति॥</span></span>
+</a>
+<a class="verse-link" href="verse-531.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 7.5.3</span><span class="bl-mr lang-mr">मंत्र 7.5.3</span></span>
+  <span><span class="deva verse-first">स यश्चित्तं ब्रह्मेत्युपास्ते चितान्वै स लोकान्ध्रुवान्ध्रुवः प्रतिष्ठितान्प्रतिष्ठितोऽव्यथमानानव्यथमानोऽभिसिध्यति यावच्चित्तस्य गतं तत्रास्य यथाकामचारो भवति यश्चित्तं ब्रह्मेत्युपास्तेऽस्ति भगवश्चित्ताद्भूय इति चित्ताद्वाव भूयोऽस्तीति तन्मे भगवान्ब्रवीत्विति॥</span></span>
+</a><h3 class="catch"><span class="bl-en lang-en">Khaṇḍa 6</span><span class="bl-mr lang-mr">खण्ड 6</span></h3>
+<a class="verse-link" href="verse-532.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 7.6.1</span><span class="bl-mr lang-mr">मंत्र 7.6.1</span></span>
+  <span><span class="deva verse-first">ध्यानं वाव चित्ताद्भूयो ध्यायतीव पृथिवी ध्यायतीवान्तरिक्षं ध्यायतीव द्यौर्ध्यायन्तीवापो ध्यायन्तीव पर्वता देवमनुष्यास्तस्माद्य इह मनुष्याणां महत्तां प्राप्नुवन्ति ध्यानापादांशा इवैव ते भवन्त्यथ येऽल्पाः कलहिनः पिशुना उपवादिनस्तेऽथ ये प्रभवो ध्यानापादांशा इवैव ते भवन्ति ध्यानमुपास्स्वेति॥</span></span>
+</a>
+<a class="verse-link" href="verse-533.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 7.6.2</span><span class="bl-mr lang-mr">मंत्र 7.6.2</span></span>
+  <span><span class="deva verse-first">स यो ध्यानं ब्रह्मेत्युपास्ते यावद्ध्यानस्य गतं तत्रास्य यथाकामचारो भवति यो ध्यानं ब्रह्मेत्युपास्तेऽस्ति भगवो ध्यानाद्भूय इति ध्यानाद्वाव भूयोऽस्तीति तन्मे भगवान्ब्रवीत्विति॥</span></span>
+</a><h3 class="catch"><span class="bl-en lang-en">Khaṇḍa 7</span><span class="bl-mr lang-mr">खण्ड 7</span></h3>
+<a class="verse-link" href="verse-534.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 7.7.1</span><span class="bl-mr lang-mr">मंत्र 7.7.1</span></span>
+  <span><span class="deva verse-first">विज्ञानं वाव ध्यानाद्भूयो विज्ञानेन वा ऋग्वेदं विजानाति यजुर्वेदं सामवेदमाथर्वणं चतुर्थमितिहासपुराणं पञ्चमं वेदानां वेदं पित्र्यं राशिं दैवं निधिं वाकोवाक्यमेकायनं देवविद्यां ब्रह्मविद्यां भूतविद्यां क्षत्त्रविद्यां नक्षत्रविद्यां सर्पदेवजनविद्यां दिवं च पृथिवीं च वायुं चाकाशं चापश्च तेजश्च देवांश्च मनुष्यांश्च पशूंश्च वयांसि च तृणवनस्पतीञ्छ्वापदान्याकीटपतङ्गपिपीलकं धर्मं चाधर्मं च सत्यं चानृतं च साधु चासाधु च हृदयज्ञं चाहृदयज्ञं चान्नं च रसं चेमं च लोकममुं च विज्ञानेनैव विजानाति विज्ञानमुपास्स्वेति॥</span></span>
+</a>
+<a class="verse-link" href="verse-535.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 7.7.2</span><span class="bl-mr lang-mr">मंत्र 7.7.2</span></span>
+  <span><span class="deva verse-first">स यो विज्ञानं ब्रह्मेत्युपास्ते विज्ञानवतो वै स लोकाञ्ज्ञानवतोऽभिसिध्यति यावद्विज्ञानस्य गतं तत्रास्य यथाकामचारो भवति यो विज्ञानं ब्रह्मेत्युपास्तेऽस्ति भगवो विज्ञानाद्भूय इति विज्ञानाद्वाव भूयोऽस्तीति तन्मे भगवान्ब्रवीत्विति॥</span></span>
+</a><h3 class="catch"><span class="bl-en lang-en">Khaṇḍa 8</span><span class="bl-mr lang-mr">खण्ड 8</span></h3>
+<a class="verse-link" href="verse-536.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 7.8.1</span><span class="bl-mr lang-mr">मंत्र 7.8.1</span></span>
+  <span><span class="deva verse-first">बलं वाव विज्ञानाद्भूयोऽपि ह शतं विज्ञानवतामेको बलवानाकम्पयते स यदा बली भवत्यथोत्थाता भवत्युत्तिष्ठन्परिचरिता भवति परिचरन्नुपसत्ता भवत्युपसीदन्द्रष्टा भवति श्रोता भवति मन्ता भवति बोद्धा भवति कर्ता भवति विज्ञाता भवति बलेन वै पृथिवी तिष्ठति बलेनान्तरिक्षं बलेन द्यौर्बलेन पर्वता बलेन देवमनुष्या बलेन पशवश्च वयांसि च तृणवनस्पतयः श्वापदान्याकीटपतङ्गपिपीलकं बलेन लोकस्तिष्ठति बलमुपास्स्वेति॥</span></span>
+</a>
+<a class="verse-link" href="verse-537.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 7.8.2</span><span class="bl-mr lang-mr">मंत्र 7.8.2</span></span>
+  <span><span class="deva verse-first">स यो बलं ब्रह्मेत्युपास्ते यावद्बलस्य गतं तत्रास्य यथाकामचारो भवति यो बलं ब्रह्मेत्युपास्तेऽस्ति भगवो बलाद्भूय इति बलाद्वाव भूयोऽस्तीति तन्मे भगवान्ब्रवीत्विति॥</span></span>
+</a><h3 class="catch"><span class="bl-en lang-en">Khaṇḍa 9</span><span class="bl-mr lang-mr">खण्ड 9</span></h3>
+<a class="verse-link" href="verse-538.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 7.9.1</span><span class="bl-mr lang-mr">मंत्र 7.9.1</span></span>
+  <span><span class="deva verse-first">अन्नं वाव बलाद्भूयस्तस्माद्यद्यपि दश रात्रीर्नाश्नीयाद्यद्यु ह जीवेदथवाद्रष्टाश्रोतामन्ताबोद्धाकर्ताविज्ञाता भवत्यथान्नस्यायै द्रष्टा भवति श्रोता भवति मन्ता भवति बोद्धा भवति कर्ता भवति विज्ञाता भवत्यन्नमुपास्स्वेति॥ (भवत्यथान्नस्यायी)</span></span>
+</a>
+<a class="verse-link" href="verse-539.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 7.9.2</span><span class="bl-mr lang-mr">मंत्र 7.9.2</span></span>
+  <span><span class="deva verse-first">स योऽन्नं ब्रह्मेत्युपास्तेऽन्नवतो वै स लोकान्पानवतोऽभिसिध्यति यावदन्नस्य गतं तत्रास्य यथाकामचारो भवति योऽन्नं ब्रह्मेत्युपास्तेऽस्ति भगवोऽन्नाद्भूय इत्यन्नाद्वाव भूयोऽस्तीति तन्मे भगवान्ब्रवीत्विति॥</span></span>
+</a><h3 class="catch"><span class="bl-en lang-en">Khaṇḍa 10</span><span class="bl-mr lang-mr">खण्ड 10</span></h3>
+<a class="verse-link" href="verse-540.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 7.10.1</span><span class="bl-mr lang-mr">मंत्र 7.10.1</span></span>
+  <span><span class="deva verse-first">आपो वावान्नाद्भूयस्तस्माद्यदा सुवृष्टिर्न भवति व्याधीयन्ते प्राणा अन्नं कनीयो भविष्यतीत्यथ यदा सुवृष्टिर्भवत्यानन्दिनः प्राणा भवन्त्यन्नं बहु भविष्यतीत्याप एवेमा मूर्ता येयं पृथिवी यदन्तरिक्षं यद्द्यौर्यत्पर्वता यद्देवमनुष्या यत्पशवश्च वयांसि च तृणवनस्पतयः श्वापदान्याकीटपतङ्गपिपीलकमाप एवेमा मूर्ता अप उपास्स्वेति॥</span></span>
+</a>
+<a class="verse-link" href="verse-541.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 7.10.2</span><span class="bl-mr lang-mr">मंत्र 7.10.2</span></span>
+  <span><span class="deva verse-first">स योऽपो ब्रह्मेत्युपास्त आप्नोति सर्वान्कामांस्तृप्तिमान्भवति यावदपां गतं तत्रास्य यथाकामचारो भवति योऽपो ब्रह्मेत्युपास्तेऽस्ति भगवोऽद्भ्यो भूय इत्यद्भ्यो वाव भूयोऽस्तीति तन्मे भगवान्ब्रवीत्विति॥</span></span>
+</a><h3 class="catch"><span class="bl-en lang-en">Khaṇḍa 11</span><span class="bl-mr lang-mr">खण्ड 11</span></h3>
+<a class="verse-link" href="verse-542.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 7.11.1</span><span class="bl-mr lang-mr">मंत्र 7.11.1</span></span>
+  <span><span class="deva verse-first">तेजो वावाद्भ्यो भूयस्तद्वा एतद्वायुमागृह्याकाशमभितपति तदाहुर्निशोचति नितपति वर्षिष्यति वा इति तेज एव तत्पूर्वं दर्शयित्वाथापः सृजते तदेतदूर्ध्वाभिश्च तिरश्चीभिश्च विद्युद्भिराह्रादाश्चरन्ति तस्मादाहुर्विद्योतते स्तनयति वर्षिष्यति वा इति तेज एव तत्पूर्वं दर्शयित्वाथापः सृजते तेज उपास्स्वेति॥</span></span>
+</a>
+<a class="verse-link" href="verse-543.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 7.11.2</span><span class="bl-mr lang-mr">मंत्र 7.11.2</span></span>
+  <span><span class="deva verse-first">स यस्तेजो ब्रह्मेत्युपास्ते तेजस्वी वै स तेजस्वतो लोकान्भास्वतोऽपहततमस्कानभिसिध्यति यावत्तेजसो गतं तत्रास्य यथाकामचारो भवति यस्तेजो ब्रह्मेत्युपास्तेऽस्ति भगवस्तेजसो भूय इति तेजसो वाव भूयोऽस्तीति तन्मे भगवान्ब्रवीत्विति॥</span></span>
+</a><h3 class="catch"><span class="bl-en lang-en">Khaṇḍa 12</span><span class="bl-mr lang-mr">खण्ड 12</span></h3>
+<a class="verse-link" href="verse-544.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 7.12.1</span><span class="bl-mr lang-mr">मंत्र 7.12.1</span></span>
+  <span><span class="deva verse-first">आकाशो वाव तेजसो भूयानाकाशे वै सूर्याचन्द्रमसावुभौ विद्युन्नक्षत्राण्यग्निराकाशेनाह्वयत्याकाशेन शृणोत्याकाशेन प्रतिशृणोत्याकाशे रमत आकाशे न रमत आकाशे जायत आकाशमभिजायत आकाशमुपास्स्वेति॥</span></span>
+</a>
+<a class="verse-link" href="verse-545.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 7.12.2</span><span class="bl-mr lang-mr">मंत्र 7.12.2</span></span>
+  <span><span class="deva verse-first">स य आकाशं ब्रह्मेत्युपास्त आकाशवतो वै स लोकान्प्रकाशवतोऽसम्बाधानुरुगायवतोऽभिसिध्यति यावदाकाशस्य गतं तत्रास्य यथाकामचारो भवति य आकाशं ब्रह्मेत्युपास्तेऽस्ति भगव आकाशाद्भूय इत्याकाशाद्वाव भूयोऽस्तीति तन्मे भगवान्ब्रवीत्विति॥</span></span>
+</a><h3 class="catch"><span class="bl-en lang-en">Khaṇḍa 13</span><span class="bl-mr lang-mr">खण्ड 13</span></h3>
+<a class="verse-link" href="verse-546.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 7.13.1</span><span class="bl-mr lang-mr">मंत्र 7.13.1</span></span>
+  <span><span class="deva verse-first">स्मरो वावाकाशाद्भूयस्तस्माद्यद्यपि बहव आसीरन्न स्मरन्तो नैव ते कंचन शृणुयुर्न मन्वीरन्न विजानीरन्यदा वाव ते स्मरेयुरथ शृणुयुरथ मन्वीरन्नथ विजानीरन्स्मरेण वै पुत्रान्विजानाति स्मरेण पशून्स्मरमुपास्स्वेति॥</span></span>
+</a>
+<a class="verse-link" href="verse-547.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 7.13.2</span><span class="bl-mr lang-mr">मंत्र 7.13.2</span></span>
+  <span><span class="deva verse-first">स यः स्मरं ब्रह्मेत्युपास्ते यावत्स्मरस्य गतं तत्रास्य यथाकामचारो भवति यः स्मरं ब्रह्मेत्युपास्तेऽस्ति भगवः स्मराद्भूय इति स्मराद्वाव भूयोऽस्तीति तन्मे भगवान्ब्रवीत्विति॥</span></span>
+</a><h3 class="catch"><span class="bl-en lang-en">Khaṇḍa 14</span><span class="bl-mr lang-mr">खण्ड 14</span></h3>
+<a class="verse-link" href="verse-548.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 7.14.1</span><span class="bl-mr lang-mr">मंत्र 7.14.1</span></span>
+  <span><span class="deva verse-first">आशा वाव स्मराद्भूयस्याशेद्धो वै स्मरो मन्त्रानधीते कर्माणि कुरुते पुत्रांश्च पशूंश्चेच्छत इमं च लोकममुं चेच्छत आशामुपास्स्वेति॥</span></span>
+</a>
+<a class="verse-link" href="verse-549.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 7.14.2</span><span class="bl-mr lang-mr">मंत्र 7.14.2</span></span>
+  <span><span class="deva verse-first">स य आशां ब्रह्मेत्युपास्त आशयास्य सर्वे कामाः समृध्यन्त्यमोघा हास्याशिषो भवन्ति यावदाशाया गतं तत्रास्य यथाकामचारो भवति य आशां ब्रह्मेत्युपास्तेऽस्ति भगव आशाया भूय इत्याशाया वाव भूयोऽस्तीति तन्मे भगवान्ब्रवीत्विति॥</span></span>
+</a><h3 class="catch"><span class="bl-en lang-en">Khaṇḍa 15</span><span class="bl-mr lang-mr">खण्ड 15</span></h3>
+<a class="verse-link" href="verse-550.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 7.15.1</span><span class="bl-mr lang-mr">मंत्र 7.15.1</span></span>
+  <span><span class="deva verse-first">प्राणो वा आशाया भूयान्यथा वा अरा नाभौ समर्पिता एवमस्मिन्प्राणे सर्वं समर्पितं प्राणः प्राणेन याति प्राणः प्राणं ददाति प्राणाय ददाति प्राणो ह पिता प्राणो माता प्राणो भ्राता प्राणः स्वसा प्राण आचार्यः प्राणो ब्राह्मणः॥</span></span>
+</a>
+<a class="verse-link" href="verse-551.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 7.15.2</span><span class="bl-mr lang-mr">मंत्र 7.15.2</span></span>
+  <span><span class="deva verse-first">स यदि पितरं वा मातरं वा भ्रातरं वा स्वसारं वाचार्यं वा ब्राह्मणं वा किंचिद्भृशमिव प्रत्याह धिक्त्वास्त्वित्येवैनमाहुः पितृहा वै त्वमसि मातृहा वै त्वमसि भ्रातृहा वै त्वमसि स्वसृहा वै त्वमस्याचार्यहा वै त्वमसि ब्राह्मणहा वै त्वमसीति॥</span></span>
+</a>
+<a class="verse-link" href="verse-552.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 7.15.3</span><span class="bl-mr lang-mr">मंत्र 7.15.3</span></span>
+  <span><span class="deva verse-first">अथ यद्यप्येनानुत्क्रान्तप्राणाञ्छूलेन समासं व्यतिषंदहेन्नैवैनं ब्रूयुः पितृहासीति न मातृहासीति न भ्रातृहासीति न स्वसृहासीति नाचार्यहासीति न ब्राह्मणहासीति॥</span></span>
+</a>
+<a class="verse-link" href="verse-553.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 7.15.4</span><span class="bl-mr lang-mr">मंत्र 7.15.4</span></span>
+  <span><span class="deva verse-first">प्राणो ह्येवैतानि सर्वाणि भवति स वा एष एवं पश्यन्नेवं मन्वान एवं विजानन्नतिवादी भवति तं चेद्ब्रूयुरतिवाद्यसीत्यतिवाद्यस्मीति ब्रूयान्नापह्नुवीत॥</span></span>
+</a><h3 class="catch"><span class="bl-en lang-en">Khaṇḍa 16 — The Knowledge of the Truth</span><span class="bl-mr lang-mr">खण्ड 16 — सत्याचे ज्ञान</span></h3>
+<a class="verse-link" href="verse-554.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 7.16.1</span><span class="bl-mr lang-mr">मंत्र 7.16.1</span></span>
+  <span><span class="deva verse-first">एष तु वा अतिवदति यः सत्येनातिवदति सोऽहं भगवः सत्येनातिवदानीति सत्यं त्वेव विजिज्ञासितव्यमिति सत्यं भगवो विजिज्ञास इति॥</span></span>
+</a><h3 class="catch"><span class="bl-en lang-en">Khaṇḍa 17 — Truth depends upon Understanding</span><span class="bl-mr lang-mr">खण्ड 17 — सत्य हे विज्ञानावर अवलंबून</span></h3>
+<a class="verse-link" href="verse-555.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 7.17.1</span><span class="bl-mr lang-mr">मंत्र 7.17.1</span></span>
+  <span><span class="deva verse-first">यदा वै विजानात्यथ सत्यं वदति नाविजानन्सत्यं वदति विजानन्नेव सत्यं वदति विज्ञानं त्वेव विजिज्ञासितव्यमिति विज्ञानं भगवो विजिज्ञास इति॥</span></span>
+</a><h3 class="catch"><span class="bl-en lang-en">Khaṇḍa 18 — Understanding depends upon Reflection</span><span class="bl-mr lang-mr">खण्ड 18 — विज्ञान हे मननावर अवलंबून</span></h3>
+<a class="verse-link" href="verse-556.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 7.18.1</span><span class="bl-mr lang-mr">मंत्र 7.18.1</span></span>
+  <span><span class="deva verse-first">यदा वै मनुतेऽथ विजानाति नामत्वा विजानाति मत्वैव विजानाति मतिस्त्वेव विजिज्ञासितव्येति मतिं भगवो विजिज्ञास इति॥</span></span>
+</a><h3 class="catch"><span class="bl-en lang-en">Khaṇḍa 19 — Reflection depends upon Faith</span><span class="bl-mr lang-mr">खण्ड 19 — मनन हे श्रद्धेवर अवलंबून</span></h3>
+<a class="verse-link" href="verse-557.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 7.19.1</span><span class="bl-mr lang-mr">मंत्र 7.19.1</span></span>
+  <span><span class="deva verse-first">यदा वै श्रद्दधात्यथ मनुते नाश्रद्दधन्मनुते श्रद्दधदेव मनुते श्रद्धा त्वेव विजिज्ञासितव्येति श्रद्धां भगवो विजिज्ञास इति॥</span></span>
+</a><h3 class="catch"><span class="bl-en lang-en">Khaṇḍa 20 — Faith depends upon Single-Mindedness</span><span class="bl-mr lang-mr">खण्ड 20 — श्रद्धा ही निष्ठेवर अवलंबून</span></h3>
+<a class="verse-link" href="verse-558.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 7.20.1</span><span class="bl-mr lang-mr">मंत्र 7.20.1</span></span>
+  <span><span class="deva verse-first">यदा वै निस्तिष्ठत्यथ श्रद्दधाति नानिस्तिष्ठञ्छ्रद्दधाति निस्तिष्ठन्नेव श्रद्दधाति निष्ठा त्वेव विजिज्ञासितव्येति निष्ठां भगवो विजिज्ञास इति॥</span></span>
+</a><h3 class="catch"><span class="bl-en lang-en">Khaṇḍa 21 — Single-Mindedness depends upon Concentration</span><span class="bl-mr lang-mr">खण्ड 21 — निष्ठा ही एकाग्रतेवर अवलंबून</span></h3>
+<a class="verse-link" href="verse-559.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 7.21.1</span><span class="bl-mr lang-mr">मंत्र 7.21.1</span></span>
+  <span><span class="deva verse-first">यदा वै करोत्यथ निस्तिष्ठति नाकृत्वा निस्तिष्ठति कृत्वैव निस्तिष्ठति कृतिस्त्वेव विजिज्ञासितव्येति कृतिं भगवो विजिज्ञास इति॥</span></span>
+</a><h3 class="catch"><span class="bl-en lang-en">Khaṇḍa 22 — Concentration depends upon Bliss</span><span class="bl-mr lang-mr">खण्ड 22 — एकाग्रता ही सुखावर अवलंबून</span></h3>
+<a class="verse-link" href="verse-560.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 7.22.1</span><span class="bl-mr lang-mr">मंत्र 7.22.1</span></span>
+  <span><span class="deva verse-first">यदा वै सुखं लभतेऽथ करोति नासुखं लब्ध्वा करोति सुखमेव लब्ध्वा करोति सुखं त्वेव विजिज्ञासितव्यमिति सुखं भगवो विजिज्ञास इति॥</span></span>
+</a><h3 class="catch"><span class="bl-en lang-en">Khaṇḍa 23 — The Infinite is Bliss</span><span class="bl-mr lang-mr">खण्ड 23 — अनंत हेच सुख</span></h3>
+<a class="verse-link" href="verse-561.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 7.23.1</span><span class="bl-mr lang-mr">मंत्र 7.23.1</span></span>
+  <span><span class="deva verse-first">यो वै भूमा तत्सुखं नाल्पे सुखमस्ति भूमैव सुखं भूमा त्वेव विजिज्ञासितव्य इति भूमानं भगवो विजिज्ञास इति॥</span></span>
+</a><h3 class="catch"><span class="bl-en lang-en">Khaṇḍa 24 — The Infinite and the Finite</span><span class="bl-mr lang-mr">खण्ड 24 — अनंत आणि सांत</span></h3>
+<a class="verse-link" href="verse-562.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 7.24.1</span><span class="bl-mr lang-mr">मंत्र 7.24.1</span></span>
+  <span><span class="deva verse-first">यत्र नान्यत्पश्यति नान्यच्छृणोति नान्यद्विजानाति स भूमाथ यत्रान्यत्पश्यत्यन्यच्छृणोत्यन्यद्विजानाति तदल्पं यो वै भूमा तदमृतमथ यदल्पं तन्मर्त्यं स भगवः कस्मिन्प्रतिष्ठित इति स्वे महिम्नि यदि वा न महिम्नीति॥</span></span>
+</a>
+<a class="verse-link" href="verse-563.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 7.24.2</span><span class="bl-mr lang-mr">मंत्र 7.24.2</span></span>
+  <span><span class="deva verse-first">गोअश्वमिह महिमेत्याचक्षते हस्तिहिरण्यं दासभार्यं क्षेत्राण्यायतनानीति नाहमेवं ब्रवीमि ब्रवीमीति होवाचान्यो ह्यन्यस्मिन्प्रतिष्ठित इति॥</span></span>
+</a><h3 class="catch"><span class="bl-en lang-en">Khaṇḍa 25 — Instruction about the Infinite</span><span class="bl-mr lang-mr">खण्ड 25 — अनंताविषयी उपदेश</span></h3>
+<a class="verse-link" href="verse-564.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 7.25.1</span><span class="bl-mr lang-mr">मंत्र 7.25.1</span></span>
+  <span><span class="deva verse-first">स एवाधस्तात्स उपरिष्टात्स पश्चात्स पुरस्तात्स दक्षिणतः स उत्तरतः स एवेदं सर्वमित्यथातोऽहङ्कारादेश एवाहमेवाधस्तादहमुपरिष्टादहं पश्चादहं पुरस्तादहं दक्षिणतोऽहमुत्तरतोऽहमेवेदं सर्वमिति॥</span></span>
+</a>
+<a class="verse-link" href="verse-565.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 7.25.2</span><span class="bl-mr lang-mr">मंत्र 7.25.2</span></span>
+  <span><span class="deva verse-first">अथात आत्मादेश एवात्मैवाधस्तादात्मोपरिष्टादात्मा पश्चादात्मा पुरस्तादात्मा दक्षिणत आत्मोत्तरत आत्मैवेदं सर्वमिति स वा एष एवं पश्यन्नेवं मन्वान एवं विजानन्नात्मरतिरात्मक्रीड आत्ममिथुन आत्मानन्दः स स्वराड्भवति तस्य सर्वेषु लोकेषु कामचारो भवति अथ येऽन्यथातो विदुरन्यराजानस्ते क्षय्यलोका भवन्ति तेषां सर्वेषु लोकेष्वकामचारो भवति॥</span></span>
+</a><h3 class="catch"><span class="bl-en lang-en">Khaṇḍa 26 — Self-knowledge</span><span class="bl-mr lang-mr">खण्ड 26 — आत्मज्ञान</span></h3>
+<a class="verse-link" href="verse-566.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 7.26.1</span><span class="bl-mr lang-mr">मंत्र 7.26.1</span></span>
+  <span><span class="deva verse-first">तस्य ह वा एतस्यैवं पश्यत एवं मन्वानस्यैवं विजानत आत्मतः प्राण आत्मत आशात्मतः स्मर आत्मत आकाश आत्मतस्तेज आत्मत आप आत्मत आविर्भावतिरोभावावात्मतोऽन्नमात्मतो बलमात्मतो विज्ञानमात्मतो ध्यानमात्मतश्चित्तमात्मतः सङ्कल्प आत्मतो मन आत्मतो वागात्मतो नामात्मतो मन्त्रा आत्मतः कर्माण्यात्मत एवेदं सर्वमिति॥</span></span>
+</a>
+<a class="verse-link" href="verse-567.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 7.26.2</span><span class="bl-mr lang-mr">मंत्र 7.26.2</span></span>
+  <span><span class="deva verse-first">तदेष श्लोकः। न पश्यो मृत्युं पश्यति न रोगं नोत दुःखताम्। सर्वं ह पश्यः पश्यति सर्वमाप्नोति सर्वश इति॥ स एकधा भवति त्रिधा भवति पञ्चधा। सप्तधा नवधा चैव पुनश्चैकादशः स्मृतः। शतं च दश चैकश्च सहस्राणि च विंशतिः॥ आहारशुद्धौ सत्त्वशुद्धिः सत्त्वशुद्धौ ध्रुवा स्मृतिः स्मृतिलम्भे सर्वग्रन्थीनां विप्रमोक्षस्तस्मै मृदितकषायाय तमसस्पारं दर्शयति भगवान्सनात्कुमारस्तं स्कन्द इत्याचक्षते तं स्कन्द इत्याचक्षते॥</span></span>
+</a>
+<div class="pagenav"><a href="../adhyaya-06/index.html"><div class="lbl">&larr; Previous chapter</div><div>Chapter 6 — Sad-vidyā: &#x27;That Thou Art&#x27;</div></a><a class="next" href="../adhyaya-08/index.html"><div class="lbl">Next chapter &rarr;</div><div>Chapter 8 — The Heart-Lotus and the Doctrine of Prajāpati</div></a></div>
+
+<div class="jayjay end deva">॥ ॐ आप्यायन्तु ममाङ्गानि ॥</div>
+<div class="footer"><span class="bl-en lang-en">Chāndogya Upaniṣad Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">छान्दोग्य उपनिषद अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'chandogya-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+<script>(function(){document.querySelectorAll('form.goto').forEach(function(f){f.addEventListener('submit',function(e){e.preventDefault();
+var k=parseInt(f.k.value,10),m=parseInt(f.getAttribute('data-max'),10);
+if(!k||k<1||k>m){f.k.setCustomValidity('1–'+m);f.k.reportValidity();return;}f.k.setCustomValidity('');
+location.href=f.getAttribute('data-pat').replace('{k}',k);});});})();</script>
+</body>
+</html>
